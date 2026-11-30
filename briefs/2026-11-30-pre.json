@@ -1,0 +1,187 @@
+{
+ "id": "2026-11-30-pre",
+ "edition": "盤前快訊",
+ "date": "11/30（一）",
+ "time": "多倫多 08:23",
+ "updated": "11/30 09:00",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "+0.8%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "+0.45%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "+0.2%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "+0.2%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "AI 股延續反彈 Nasdaq 期貨 +0.8% 傳 Tesla 與 SpaceX 近合併",
+  "headline_en": "AI shares extend recovery; Nasdaq futures +0.8%; Tesla-SpaceX merger reported near",
+  "body": "上週五美股收盤：S&P 500 7,297.49（+1.60%）、Dow 50,774.94（+1.18%）、Nasdaq 24,129.50（+2.30%）；TSX 週五收漲 1.20%，為近三年最大單週漲幅。今早期貨續揚，Nasdaq 100 在 11 月仍約 -6%，較 10/6 高點低約 14.4%。華爾街日報稱 Tesla 與 SpaceX 接近全股票合併，Nvidia 執行長週二、週四赴國會。"
+ },
+ "points": [
+  {
+   "zh": "Anthropic 盤前 94.52 美元，高於 83 美元發行價約 14%",
+   "en": "Anthropic at $94.52 premarket, ~14% above $83 IPO price"
+  },
+  {
+   "zh": "今天加拿大第三季 GDP 公布；美國非農就業週五公布",
+   "en": "Canada Q3 GDP due today; US payrolls Friday"
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "輝達 Nvidia",
+     "note": "盤前 -1% 至 149.03 美元，黃仁勳本週赴國會作證",
+     "verdict": "",
+     "change": "-1%（盤前）",
+     "detail": {
+      "headline": "Nvidia 盤前小跌，黃仁勳本週將赴國會作證",
+      "name_en": "NVIDIA Corp.",
+      "exchange": "Nasdaq",
+      "change_note": "盤前，約 US$149.03",
+      "summary": "Nvidia 盤前下跌近 1%，報約 149.03 美元。黃仁勳週二將與三個眾議院委員會閉門會談，週四出席參議院銀行委員會公開聽證。Nvidia 上週反彈近 20%，但 11 月仍跌逾 26%，較 10 月 6 日高點低約 38%。",
+      "risks": "國會聽證結果；11 月跌幅仍深",
+      "plain": "輝達上週大反彈，今早小跌，因為執行長本週要去國會說明。",
+      "sources": [
+       {
+        "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony（Forbes）",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic",
+     "note": "週五大漲近 11% 後，盤前再漲近 2.9% 至 94.52 美元",
+     "verdict": "",
+     "change": "+2.9%（盤前）",
+     "detail": {
+      "headline": "Anthropic 週五大漲近 11% 後盤前再漲，報 94.52 美元",
+      "name_en": "Anthropic PBC",
+      "exchange": "Nasdaq",
+      "change_note": "盤前，約 US$94.52（週五漲幅取自單一來源，未取得官方收盤價）",
+      "summary": "Anthropic 盤前上漲近 2.9%，報約 94.52 美元，高於 83 美元發行價約 14%。來源指它週五已大漲近 11%。價格僅取自單一來源。",
+      "risks": "波動極大；價格單一來源",
+      "plain": "Anthropic 上週五漲很多，今天盤前繼續上漲，離首日收盤價 97 美元不遠。",
+      "sources": [
+       {
+        "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony（Forbes）",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "TSLA",
+     "name": "特斯拉 Tesla",
+     "note": "傳與 SpaceX 接近全股票合併，盤前 +1.6% 至 406.25 美元",
+     "verdict": "",
+     "change": "+1.6%（盤前）",
+     "detail": {
+      "headline": "華爾街日報：Tesla 與 SpaceX 接近達成全股票合併",
+      "name_en": "Tesla, Inc.",
+      "exchange": "Nasdaq",
+      "change_note": "盤前，約 US$406.25",
+      "summary": "華爾街日報報導，Tesla 與 SpaceX 正接近達成全股票合併，若成真將是史上最大規模。這是媒體報導，雙方尚未正式公告，條件與時程未取得；來源指交易可能面臨中國與歐盟的審查。Tesla 盤前約 +1.6%。",
+      "risks": "媒體報導未證實；監管審查",
+      "plain": "有報導說特斯拉和 SpaceX 快談成合併，還沒有官方確認。",
+      "sources": [
+       {
+        "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony（Forbes）",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "美光 Micron",
+     "note": "盤前 +4.1% 至 673.35 美元",
+     "verdict": "",
+     "change": "+4.1%（盤前）",
+     "detail": {
+      "headline": "Micron 盤前上漲 4.1%",
+      "name_en": "Micron Technology",
+      "exchange": "Nasdaq",
+      "change_note": "盤前，約 US$673.35",
+      "summary": "Micron 盤前上漲 4.1%，報約 673.35 美元，與 Sandisk（+6.1%）、AMD（+2.1%）同步反彈。",
+      "risks": "11 月波動大",
+      "plain": "美光續漲，延續上週 AI 股反彈。",
+      "sources": [
+       {
+        "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony（Forbes）",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "本期未查到個別消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "盤前約 -1% 至 132.30 美元；傳與 Tesla 接近合併",
+     "verdict": "",
+     "change": "-1%（盤前）",
+     "detail": {
+      "headline": "SpaceX 盤前小跌，華爾街日報稱與 Tesla 接近全股票合併",
+      "name_en": "Space Exploration Technologies",
+      "exchange": "Nasdaq",
+      "change_note": "盤前，約 US$132.30",
+      "summary": "SpaceX 盤前下跌約 1%，報約 132.30 美元。華爾街日報稱它與 Tesla 接近全股票合併；雙方尚未正式確認，交易條件未取得。",
+      "risks": "媒體報導未證實；監管審查",
+      "plain": "SpaceX 小跌，市場在看和特斯拉合併的傳聞。",
+      "sources": [
+       {
+        "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony（Forbes）",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "金價 +0.3% 但 11 月將連三個月下跌",
+   "detail": "受美元走強與聯準會升息預期壓抑；銀價 +0.4%；銅雖微升，但本月跌幅為 15 年來最大。"
+  },
+  {
+   "text": "Brent +0.8%，11 月將是 6 月以來首度月跌",
+   "detail": "中東產油國持續出口，即使荷莫茲海峽有油輪遇襲。"
+  },
+  {
+   "text": "市場預期加拿大央行與聯準會年底前可能升息",
+   "detail": "來源未給出機率；加拿大聯邦前六個月赤字縮小至 105 億加元。加拿大第三季 GDP 今天公布（各來源對時間說法不一，請以官方為準）。"
+  }
+ ],
+ "next_label": "今日留意",
+ "next": "加拿大 Q3 GDP；黃仁勳週二國會閉門會談；本期未查到今天加拿大大型股財報",
+ "sources": "Forbes、IUX24"
+}
