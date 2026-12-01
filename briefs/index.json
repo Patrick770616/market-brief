@@ -1,16 +1,10 @@
 {
  "briefs": [
   {
-   "id": "2026-11-30-post",
-   "date": "11/30（一）",
-   "edition": "盤後快訊",
-   "headline": "11 月最後一天 Nasdaq 漲 1.45% Anthropic 重回 100 美元之上"
-  },
-  {
-   "id": "2026-11-30-pre",
-   "date": "11/30（一）",
+   "id": "2026-12-01-pre",
+   "date": "12/1（二）",
    "edition": "盤前快訊",
-   "headline": "AI 股延續反彈 Nasdaq 期貨 +0.8% 傳 Tesla 與 SpaceX 近合併"
+   "headline": "AI 股延續反彈 Nvidia 宣布多項合作 加拿大銀行財報週開跑"
   }
  ]
 }

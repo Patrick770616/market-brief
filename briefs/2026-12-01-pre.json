@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-01-pre",
+ "edition": "盤前快訊",
+ "date": "12/1（二）",
+ "time": "多倫多 08:23",
+ "updated": "12/1 09:00",
+ "indices": [
+  {
+   "name": "Nasdaq 期指",
+   "change": "+0.2%至+0.9%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "+0.24%至+0.53%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "+0.12%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "+0.2%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "AI 股延續反彈 Nvidia 宣布多項合作 加拿大銀行財報週開跑",
+  "headline_en": "AI stocks extend recovery; Nvidia announces partnerships; Canadian bank earnings week begins",
+  "body": "昨天 S&P 500 收 7,344.70（+0.65%）、Nasdaq 收 24,479.21（+1.45%）、TSX 收 34,950.81（+0.32%）。今早期貨續揚（各來源時點不同，Nasdaq 期貨 +0.2% 至 +0.9%）。TSX 期貨約 +0.2%，11 月累計下跌 1.9%。加拿大六大銀行本週陸續公布財報：BMO 與豐業銀行 12/2，RBC、TD、CIBC 12/3，國民銀行 12/4。"
+ },
+ "points": [
+  {
+   "zh": "市場完全計價 12 月聯準會升息 25 個基點；加拿大央行升息機率約 85%",
+   "en": "25bp Fed hike fully priced for December; BoC hike odds ~85%"
+  },
+  {
+   "zh": "今天美國 ISM 製造業 PMI、JOLTS 公布；非農週五公布",
+   "en": "US ISM manufacturing, JOLTS today; payrolls Friday"
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "12/3 公布第四季財報，預估 EPS C$4.14（去年同期 C$3.85）",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "皇家銀行將於 12 月 3 日公布財報，市場預估 EPS C$4.14",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX/NYSE",
+      "change_note": "本期無盤前漲跌幅；年初至今約 +14.5%（週五）",
+      "eps": {
+       "estimate": "C$4.14",
+       "yoy": "去年同期 C$3.85"
+      },
+      "summary": "皇家銀行預計 12 月 3 日公布第四季財報，LSEG 預估 EPS 4.14 加元，去年同期為 3.85 加元。分析師預期六大銀行平均調整後獲利年增約 8.62%，資本市場業務可能放緩，信貸準備金在 RBC、TD、CIBC 預期上升；市場也在留意重組成本與裁員傳聞（RBC 與 CIBC 均未置評）。以上為財報前預期，不是結果。",
+      "risks": "資本市場放緩；信貸準備金上升；重組成本",
+      "plain": "RBC 後天（週四）公布財報，市場預期每股賺 4.14 加幣，比去年多；明天先有 BMO 和豐業銀行。",
+      "sources": [
+       {
+        "title": "Canada's big banks expected to wrap year on soft note amid trade uncertainty, rate challenges（BNN Bloomberg）",
+        "url": "https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "輝達 Nvidia",
+     "note": "宣布多項合作，盤前漲幅各來源 +0.x% 至逾 +4%",
+     "verdict": "",
+     "change": "小漲至逾 +4%（盤前）",
+     "detail": {
+      "headline": "Nvidia 宣布多項合作，黃仁勳今天赴國會閉門會談",
+      "name_en": "NVIDIA Corp.",
+      "exchange": "Nasdaq",
+      "change_note": "盤前：一來源「小幅上漲」，另一來源「逾 +4%」（時點不同）",
+      "summary": "Nvidia 宣布與 Cerebras 的多年期策略合作、與 SpaceX 推出供太空資料中心的 Vera Rubin NVL72 運算平台、2027 年推出 Nemotron 4 開源模型，並計畫與 Corning、Micron、TSMC 在美國設廠。黃仁勳今天與國會議員閉門會談，週四赴參議院銀行委員會公開聽證。盤前漲幅兩個來源差異大，可能因時間點不同。",
+      "risks": "聽證結果；漲幅來源不一",
+      "plain": "輝達今早宣布一堆合作，股價小漲到漲四成不等（各媒體時間不同），執行長今天要去國會。",
+      "sources": [
+       {
+        "title": "Key Pre-Market News for US Stocks（Longbridge）",
+        "url": "https://longbridge.com/en/news/307349513"
+       },
+       {
+        "title": "Wall St futures gain as AI stocks extend recovery（Reuters via WKZO）",
+        "url": "https://wkzo.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "note": "傳 SpaceX 將在德州 AI 資料中心使用其燃料電池，盤前 +4.8%",
+     "verdict": "",
+     "change": "+4.8%（盤前）",
+     "detail": {
+      "headline": "報導稱 SpaceX 將在德州 AI 資料中心使用 Bloom 燃料電池，股價盤前 +4.8%",
+      "name_en": "Bloom Energy Corp.",
+      "exchange": "NYSE",
+      "change_note": "盤前",
+      "summary": "有報導稱 SpaceX 計畫在德州一座 AI 資料中心使用 Bloom Energy 的燃料電池技術，Bloom 盤前上漲 4.8%。屬媒體報導，公司與 SpaceX 均未確認細節。",
+      "risks": "媒體報導未證實",
+      "plain": "有報導說 SpaceX 要用 Bloom 的燃料電池供電，Bloom 股價盤前上漲。",
+      "sources": [
+       {
+        "title": "Wall St futures gain as AI stocks extend recovery（Reuters via WKZO）",
+        "url": "https://wkzo.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "盤前約 +2%；與 Nvidia 推出太空資料中心平台；傳被移出「金穹」計畫",
+     "verdict": "",
+     "change": "+2%（盤前）",
+     "detail": {
+      "headline": "SpaceX 盤前約 +2%，與 Nvidia 推出太空資料中心運算平台",
+      "name_en": "Space Exploration Technologies",
+      "exchange": "Nasdaq",
+      "change_note": "盤前（Longbridge）",
+      "summary": "SpaceX 盤前約上漲 2%，因與 Nvidia 推出 Vera Rubin NVL72 太空資料中心運算平台。美國媒體另報導 SpaceX 已被移出「金穹」天基攔截器計畫，細節與來源未取得。此外 SpaceX 與 Tesla 合併洽談仍屬媒體報導。",
+      "risks": "媒體報導未證實",
+      "plain": "SpaceX 和輝達合作的消息讓股價盤前上漲，但也有報導說它被移出一個國防計畫。",
+      "sources": [
+       {
+        "title": "Key Pre-Market News for US Stocks（Longbridge）",
+        "url": "https://longbridge.com/en/news/307349513"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "金價 +0.7%、白銀 +2.7%，油價 +1.5%",
+   "detail": "美元自 20 個月高點回落；Longbridge 報 WTI 83.76 美元（+1.65%）、Brent 92.14 美元（+1.88%），荷莫茲海峽油輪遇襲再推升供應疑慮。"
+  },
+  {
+   "text": "金融股占 TSX 近三分之一，銀行財報為本週重點",
+   "detail": "BMO（EPS 預估 C$3.74）與豐業銀行（C$2.16）12/2 公布；TD（C$2.49）、CIBC（C$2.52）12/3；國民銀行（C$3.26）12/4。以上皆為預估，非結果。"
+  },
+  {
+   "text": "OpenAI 籌資與加密貨幣股",
+   "detail": "金融時報報導 OpenAI 難以完成 200 億美元融資（單一來源）；Strategy +8.9%、Coinbase +6.8%、Robinhood +7.2%，隨比特幣走高。"
+  }
+ ],
+ "next_label": "今日留意",
+ "next": "ISM 製造業 PMI、JOLTS；黃仁勳國會閉門會談；明天 BMO、豐業銀行財報",
+ "sources": "Longbridge、Reuters（WKZO）、IUX24、BNN Bloomberg"
+}
