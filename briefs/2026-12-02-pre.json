@@ -1,0 +1,229 @@
+{
+ "id": "2026-12-02-pre",
+ "edition": "盤前快訊",
+ "date": "12/2（三）",
+ "time": "多倫多 08:23",
+ "updated": "12/2 09:00",
+ "indices": [
+  {
+   "name": "TSX 期指",
+   "change": "+0.3%"
+  },
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "-1.05%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.40%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "+0.01%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "豐業與 BMO 財報符合預期 TSX 期貨 +0.3% 美股科技期貨走弱",
+  "headline_en": "Scotiabank, BMO match estimates; TSX futures +0.3% while Nasdaq 100 futures slip",
+  "body": "豐業銀行與 BMO 第四季調整後 EPS 分別為 C$2.16 與 C$3.74，皆與市場預估一致，貸款損失準備金減少，帶動 TSX 期貨約 +0.3%。美股方面 Nasdaq 100 期貨約 -1.05%、S&P 500 約 -0.40%、道瓊持平（凌晨 3:06 ET 報價）；MongoDB、Credo、Okta 盤前走低。昨天 S&P 500 約 +0.83%、Nasdaq 約 +1.31%、TSX 收 34,991.76（+0.12%）。"
+ },
+ "points": [
+  {
+   "zh": "加拿大 11 月就業數據週五公布；12/9 加拿大央行升息機率約 85%",
+   "en": "Canada jobs data Friday; ~85% odds of BoC hike on Dec 9"
+  },
+  {
+   "zh": "今天盤後：Salesforce、Snowflake；盤前已有 Macy's、Signet 財報",
+   "en": "After close: Salesforce, Snowflake; Macy's and Signet reported pre-open"
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "BNS",
+     "name": "豐業銀行",
+     "note": "調整後 EPS C$2.16，符合預估；信貸損失準備金下降",
+     "verdict": "inline",
+     "change": "",
+     "detail": {
+      "headline": "豐業銀行第四季調整後 EPS C$2.16，與預估一致，貸款損失準備金減少",
+      "name_en": "Bank of Nova Scotia",
+      "exchange": "TSX/NYSE",
+      "change_note": "本期未取得盤前漲跌幅",
+      "revenue": {},
+      "eps": {
+       "actual": "調整後 C$2.16",
+       "estimate": "C$2.16",
+       "yoy": "去年同期 C$1.93"
+      },
+      "summary": "豐業銀行第四季（截至 10/31）淨利 27.78 億加元（+26%），調整後淨利 27.97 億加元（+9%）；調整後 EPS 2.16 加元（去年 1.93 加元），與市場預估 2.16 加元一致。貸款損失準備金 9.91 億加元（去年 11.13 億），準備金率 51 個基點；CET1 比率 12.7%（去年 13.2%）。加拿大零售銀行利潤 +17%、財富管理 +20%、國際銀行 +1%、環球銀行與市場 +1%。",
+      "dividend": "本季股息每股 C$1.14（去年 C$1.10）",
+      "management": "CEO Scott Thomson：2026 年表現很強，進入 2027 年動能顯著。",
+      "risks": "CET1 比率較去年下降；國際與市場業務成長有限",
+      "plain": "豐業銀行這季賺的錢和市場預期一樣，壞帳準備比去年少，股息也加了。",
+      "sources": [
+       {
+        "title": "Scotiabank reports fourth quarter and 2026 results（PR Newswire via TradingView）",
+        "url": "https://www.tradingview.com/news/prnewswire:8536ca91dda45:0-scotiabank-reports-fourth-quarter-and-2026-results/"
+       },
+       {
+        "title": "Canada's big banks expected to wrap year on soft note（BNN Bloomberg）",
+        "url": "https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "BMO",
+     "name": "蒙特婁銀行",
+     "note": "調整後 EPS C$3.74，符合預估；股息調升 4%",
+     "verdict": "inline",
+     "change": "",
+     "detail": {
+      "headline": "BMO 第四季調整後 EPS C$3.74（+14%），季度股息升 4% 至 C$1.77",
+      "name_en": "Bank of Montreal",
+      "exchange": "TSX/NYSE",
+      "change_note": "本期未取得盤前漲跌幅",
+      "eps": {
+       "actual": "調整後 C$3.74",
+       "estimate": "C$3.74"
+      },
+      "summary": "BMO 第四季報告淨利 25.2 億加元（+10%），調整後 EPS 3.74 加元（+14%），與市場預估 3.74 加元一致；全年調整後淨利 109.03 億加元（+18%），各營運部門稅前準備前盈餘創紀錄。貸款損失準備金較上季減少；季度股息調升 4% 至每股 1.77 加元。來源未提供 CET1 比率。",
+      "dividend": "季度股息 +4% 至 C$1.77",
+      "management": "CEO Darryl White：紀律執行與聚焦的資本配置。",
+      "risks": "本期未取得 CET1 與營收；單一來源整理",
+      "plain": "BMO 這季賺的和預期一樣、比去年多一成多，股息也調高了。",
+      "sources": [
+       {
+        "title": "BMO Financial Group Reports Strong Fiscal 2026 Results（MyAllies News）",
+        "url": "https://news.apps.myallies.com/article/634083/bmo-financial-group-reports-strong-fiscal-2026-results-with-increased-net"
+       },
+       {
+        "title": "Canada's big banks expected to wrap year on soft note（BNN Bloomberg）",
+        "url": "https://www.bnnbloomberg.ca/investing/2026/12/01/canadas-big-banks-expected-to-wrap-year-on-soft-note-amid-trade-uncertainty-rate-challenges/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "MDB",
+     "name": "MongoDB",
+     "note": "財報後盤前約 -9.6%",
+     "verdict": "",
+     "change": "-9.55%（盤前）",
+     "detail": {
+      "headline": "MongoDB 財報後盤前下跌約 9.6%",
+      "name_en": "MongoDB, Inc.",
+      "exchange": "Nasdaq",
+      "change_note": "盤前（延長交易時段 -9.55%）",
+      "summary": "MongoDB 公布財報後盤前下跌約 9.6%，Benzinga 標題將它與 Marvell、Credo 並列為盤前下跌股。來源未提供營收、EPS、財測與分析師預期，本期不判斷是否超預期。",
+      "risks": "財報細節本期未取得",
+      "plain": "MongoDB 財報公布後股價盤前大跌，細節要再查。",
+      "sources": [
+       {
+        "title": "Stock Market Futures Tonight（Regards of Wall Street）",
+        "url": "https://www.regardsofwallstreet.com/premarket"
+       },
+       {
+        "title": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower（Benzinga，標題）",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63784719/marvell-posts-mixed-q3-results-joins-credo-technology-mongodb-and-other-big-stocks-moving-lower-in-wednesdays-pre-market-session"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "CRDO",
+     "name": "Credo Technology",
+     "note": "盤前約 -9.7%",
+     "verdict": "",
+     "change": "-9.74%（盤前）",
+     "detail": {
+      "headline": "Credo 盤前下跌約 9.7%，Astera Labs -7.2%",
+      "name_en": "Credo Technology Group",
+      "exchange": "Nasdaq",
+      "change_note": "盤前",
+      "summary": "Credo 盤前下跌約 9.7%，Astera Labs 約 -7.2%，與 Marvell 公布「好壞參半」第三季財報有關連（來源只提供標題，未提供數字）。",
+      "risks": "原因與細節未取得",
+      "plain": "AI 網路晶片股盤前下跌，和 Marvell 財報好壞參半有關。",
+      "sources": [
+       {
+        "title": "Stock Market Futures Tonight（Regards of Wall Street）",
+        "url": "https://www.regardsofwallstreet.com/premarket"
+       },
+       {
+        "title": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower（Benzinga，標題）",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63784719/marvell-posts-mixed-q3-results-joins-credo-technology-mongodb-and-other-big-stocks-moving-lower-in-wednesdays-pre-market-session"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "OKTA",
+     "name": "Okta",
+     "note": "盤前約 -8.4%",
+     "verdict": "",
+     "change": "-8.36%（盤前）",
+     "detail": {
+      "headline": "Okta 盤前下跌約 8.4%",
+      "name_en": "Okta, Inc.",
+      "exchange": "Nasdaq",
+      "change_note": "盤前",
+      "summary": "Okta 在延長交易時段下跌約 8.4%；來源未說明原因。",
+      "risks": "原因未取得",
+      "plain": "Okta 盤前下跌，原因還沒查到。",
+      "sources": [
+       {
+        "title": "Stock Market Futures Tonight（Regards of Wall Street）",
+        "url": "https://www.regardsofwallstreet.com/premarket"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "12/3 公布財報；同業豐業、BMO 昨晚與預期一致",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "本期未查到個別消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "金價 +0.6%、銀價 +1.3%，Brent +1.5%、WTI +1.3%",
+   "detail": "中東供應疑慮推升油價；銅因供應吃緊走高。"
+  },
+  {
+   "text": "Descartes Systems 盤後公布財報",
+   "detail": "來源未提供預估數字；加拿大與巴西傳出將在 Mercosur 之外洽談雙邊貿易協議（匿名消息來源）。"
+  },
+  {
+   "text": "市場計價 12/9 聯準會升息 25 個基點",
+   "detail": "美國非農就業週五公布；黃仁勳週四赴參議院銀行委員會聽證。"
+  }
+ ],
+ "next_label": "今日留意",
+ "next": "RBC、TD、CIBC 明天（12/3）公布；今天盤後 Salesforce、Snowflake、Descartes",
+ "sources": "PR Newswire（豐業）、MyAllies（BMO）、IUX24、Regards of Wall Street、Benzinga（標題）、BNN Bloomberg"
+}
