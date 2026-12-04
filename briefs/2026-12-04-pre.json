@@ -1,0 +1,249 @@
+{
+ "id": "2026-12-04-pre",
+ "edition": "pre",
+ "date": "2026-12-04",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "約 -1.8%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.62%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "+0.12%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "下跌（未取得幅度）"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "OpenAI 營收報導衝擊晶片股，Nasdaq 100 期指跌近 1.8%；美加非農就業今日 8:30 公布",
+  "headline_en": "OpenAI revenue report hits chips; Nasdaq 100 futures down ~1.8% ahead of US and Canada jobs data",
+  "body": "《華爾街日報》報導 OpenAI 11 月年化營收約 500 億美元，與 9 月大致持平，較內部目標低約 20%，引發市場對 AI 運算投資報酬的疑慮，晶片與光通訊股盤前重挫。加拿大 11 月就業數據預期約增 2 萬人、失業率持平 6.7%（單一來源）；TSX 期指跟隨美股走低。多倫多昨日收盤價本期未取得。"
+ },
+ "points": [
+  {
+   "zh": "晶片股盤前重挫：AMD 約 -6%、英特爾約 -5%、輝達約 -4%（單一來源）。",
+   "en": "Chip stocks slide pre-market: AMD about -6%, Intel -5%, Nvidia -4% (single source)."
+  },
+  {
+   "zh": "今日 8:30 公布美國與加拿大 11 月就業數據，加拿大預期約 +2 萬人、失業率 6.7%。",
+   "en": "US and Canada November jobs data at 8:30 ET; Canada consensus about +20,000, unemployment 6.7%."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "NA",
+     "name": "National Bank of Canada",
+     "note": "今日公布第四季業績；單一來源稱調整後 EPS 3.29 加元，略高於預期 3.26",
+     "verdict": "",
+     "change": "待確認",
+     "detail": {
+      "headline": "National Bank 第四季業績今日公布",
+      "name_en": "National Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "單一來源，未確認",
+      "revenue": "",
+      "eps": "",
+      "summary": "一則二手來源稱調整後每股盈餘 3.29 加元、預期 3.26 加元，略優於預期；本期未取得營收、股息與財測，也未交叉核對，因此不下結論。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一且經改寫的來源；數字待官方新聞稿確認",
+      "plain": "加拿大國家銀行今天公布季報，初步消息顯示小幅優於預期，但還需要官方數字確認。",
+      "sources": [
+       {
+        "title": "Before the Bell（Finwire）",
+        "url": "https://finwire.io/news/stock-markets-news/before-the-bell-what-every-canadian-investor-needs-to-know-today-234"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "note": "OpenAI 營收報導拖累，盤前約 -6%",
+     "verdict": "",
+     "change": "約 -6%（盤前）",
+     "detail": {
+      "headline": "AMD 盤前跌逾 6%",
+      "name_en": "Advanced Micro Devices",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "受 OpenAI 營收低於內部目標報導影響，AI 晶片股同步下跌。本期無公司自身消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前價可能變動；單一來源",
+      "plain": "市場擔心 AI 需求不如預期，所以晶片股一起下跌。",
+      "sources": [
+       {
+        "title": "US Pre-Market 12/4（TradingKey，單一來源）",
+        "url": "https://www.tradingkey.com/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "盤前約 -4%",
+     "verdict": "",
+     "change": "約 -4%（盤前）",
+     "detail": {
+      "headline": "輝達盤前跌約 4%",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "與其他晶片股同步走弱，原因為 AI 運算投資報酬疑慮。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前價可能變動；單一來源",
+      "plain": "AI 概念股今天一起受壓。",
+      "sources": [
+       {
+        "title": "US Pre-Market 12/4（TradingKey，單一來源）",
+        "url": "https://www.tradingkey.com/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic（來源所列代號）",
+     "note": "盤前 -2.16% 至 118.42；將於 12/21 納入 Nasdaq-100",
+     "verdict": "",
+     "change": "-2.16%（盤前）",
+     "detail": {
+      "headline": "盤前下跌 2.16%，但將納入 Nasdaq-100",
+      "name_en": "Anthropic（依來源）",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 Nasdaq 將於 12/21 把它納入 Nasdaq-100，摩根大通估計被動買盤約 127 億美元；盤前仍跌 2.16% 至 118.42 美元。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源，未交叉核對",
+      "plain": "雖然即將被指數納入、會有基金被動買進，但今天盤前仍隨科技股下跌。",
+      "sources": [
+       {
+        "title": "US Pre-Market 12/4（TradingKey，單一來源）",
+        "url": "https://www.tradingkey.com/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無重大新聞",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得新消息；今日 National Bank 業績可能影響加拿大銀行股情緒。",
+      "guidance": "沒有特別消息。",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "據報 Tesla 與 SpaceX 合併洽談，兩者盤前約 -2%",
+     "verdict": "",
+     "change": "約 -2%（盤前）",
+     "detail": {
+      "headline": "媒體報導合併洽談，尚無交易",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "盤前，媒體報導",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 Tesla 與 SpaceX 因合併洽談傳聞盤前各跌約 2%，尚無正式交易。本期未確認 SPCX 與兩者的關係。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "傳聞未證實",
+      "plain": "合併只是傳聞，尚未成真。",
+      "sources": [
+       {
+        "title": "US Pre-Market 12/4（TradingKey，單一來源）",
+        "url": "https://www.tradingkey.com/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "黃金 3,648–3,655 美元，約 -2.2%～-2.3%",
+   "detail": "現貨金價回落，兩個來源數字略有差異，故列區間。"
+  },
+  {
+   "text": "原油：WTI 約 82.2–82.9 美元，Brent 約 90.2–91.1 美元，跌約 2%",
+   "detail": "美國原油與燃油庫存上升，減輕中東供應疑慮（Finwire、TradingKey）。"
+  },
+  {
+   "text": "加幣約 70 美分（1.4289 加元兌 1 美元）",
+   "detail": "單一來源。"
+  },
+  {
+   "text": "比特幣約 51,077 美元，約 -3%（單一來源）",
+   "detail": "以太幣約 +3%。"
+  },
+  {
+   "text": "今日就業數據：美國預期增約 9 萬人（10 月為 16.5 萬）；加拿大約 +2 萬、失業率 6.7%",
+   "detail": "美國預期僅見於來源標題，加拿大見於 Finwire；兩者皆單一來源。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/4 盤後 16:53；下週一 12/7 盤前 08:23",
+ "sources": [
+  {
+   "title": "TradingKey US Pre-Market",
+   "url": "https://www.tradingkey.com/"
+  },
+  {
+   "title": "Finwire Before the Bell",
+   "url": "https://finwire.io/news/stock-markets-news/before-the-bell-what-every-canadian-investor-needs-to-know-today-234"
+  }
+ ]
+}
