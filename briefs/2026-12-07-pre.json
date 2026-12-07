@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-07-pre",
+ "edition": "pre",
+ "date": "2026-12-07",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "約 -2.6%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "約 -1.5%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "約 -0.8%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "+0.27%"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "輝達財報內控缺失、Tesla 終止 SpaceX 合併談判，美股期指走低；週三 Fed 與加拿大央行同日決議",
+  "headline_en": "Nvidia control weaknesses and Tesla-SpaceX talks ending weigh on US futures; Fed and Bank of Canada decide Wednesday",
+  "body": "來源稱輝達揭露財報內部控制有重大缺失，並將延後提交 10-Q 至至少 12/9；另有報導稱美國司法部調查一名前 Megaspeed 主管。Nasdaq 100 期指約 -2.6%（早盤、單一來源）。TSX 期指受能源帶動 +0.27%。市場定價顯示週三加拿大央行升息機率約 89%、聯準會約 94%（單一來源）。上週五 TSX 收 35,458.83（-0.04%）；S&P 500 收 7,297.07（-1.47%）。"
+ },
+ "points": [
+  {
+   "zh": "週三 12/9：聯準會與加拿大央行同日決議，市場押升息；輝達 10-Q 期限同日。",
+   "en": "Wednesday: Fed and Bank of Canada decisions; markets price hikes. Nvidia 10-Q deadline the same day."
+  },
+  {
+   "zh": "Tesla 據報與 SpaceX 終止合併談判；輝達、Anthropic 盤前走弱。",
+   "en": "Tesla reportedly ends SpaceX merger talks; Nvidia and Anthropic weaker pre-market."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "ABX",
+     "name": "Barrick Mining",
+     "note": "巴基斯坦 Reko Diq 專案遇襲，三名外籍人員死亡",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "Reko Diq 專案遇襲，營運風險受關注",
+      "name_en": "Barrick Mining Corporation",
+      "exchange": "TSX",
+      "change_note": "盤前未取得股價",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 Barrick 在巴基斯坦的 Reko Diq 銅金專案遭攻擊，三名外籍人員死亡，引發外資對營運風險的關注。未取得股價與公司說明。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；尚無公司聲明",
+      "plain": "金礦公司海外礦場出了安全事件，市場在留意後續影響。",
+      "sources": [
+       {
+        "title": "iux24",
+        "url": "https://www.iux24.com/news/tsx-futures-rise-as-higher-oil-prices-offset-gold-losses-ahead-of-central-bank-meetings-20261207/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "財報內控缺失、10-Q 延後；盤前一度約 -4.2%",
+     "verdict": "",
+     "change": "盤前最多約 -4.2%",
+     "detail": {
+      "headline": "輝達揭露內控缺失，盤前走弱",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前（來源不一）",
+      "revenue": "",
+      "eps": "",
+      "summary": "PreMarket Daily 稱輝達揭露財報控制重大缺失、管理層未設定適當的治理基調，並將 10-Q 延後至至少 12/9。Investing.com 另稱 CBS 報導美國司法部調查前 Megaspeed 主管，輝達盤前最多跌 4.2%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "兩個來源各自單一，跌幅與細節未交叉核對",
+      "plain": "輝達的財報內部管控出問題，報告要晚交，加上調查消息，股價承壓。",
+      "sources": [
+       {
+        "title": "Investing.com 盤前movers（單一來源，文內數字與報價表不一致）",
+        "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+       },
+       {
+        "title": "PreMarket Daily",
+        "url": "https://premarketdaily.com/2026/12/07/jobs-shock-nvidias-filing-crisis-and-a-fed-decision-collide-in-one-week/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "note": "終止與 SpaceX 的合併談判，盤前約 -8.7%",
+     "verdict": "",
+     "change": "約 -8.7%（盤前）",
+     "detail": {
+      "headline": "Tesla 終止合併談判後盤前下跌",
+      "name_en": "Tesla, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，同頁報價表為 -3.32%，數字不一致",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱雙方特別委員會在估值等關鍵條件上無法達成共識而終止談判。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；文內與報價表數字不一致",
+      "plain": "合併談不攏，市場先賣出 Tesla。",
+      "sources": [
+       {
+        "title": "Investing.com 盤前movers（單一來源，文內數字與報價表不一致）",
+        "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic（來源所列代號）",
+     "note": "CEO 呼籲全球可驗證的 AI 暫停，盤前約 -3%",
+     "verdict": "",
+     "change": "約 -3%（盤前）",
+     "detail": {
+      "headline": "盤前下跌約 3%",
+      "name_en": "Anthropic（依來源）",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，同頁報價表為 +4.10%，數字不一致",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 CEO Amodei 呼籲全球、可驗證的 AI 發展暫停，同時承認協議不太可能達成。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；數字互相矛盾，請以即時報價為準",
+      "plain": "CEO 的呼籲引發關注，股價方向各來源不一致。",
+      "sources": [
+       {
+        "title": "Investing.com 盤前movers（單一來源，文內數字與報價表不一致）",
+        "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "未取得個別消息；週三加拿大央行決議為本週重點。",
+      "revenue": "",
+      "eps": "",
+      "summary": "",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息，留意週三央行。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "Tesla 終止合併談判後，盤前據報 +1.65%",
+     "verdict": "",
+     "change": "約 +1.65%（盤前）",
+     "detail": {
+      "headline": "Tesla 終止談判，SPCX 盤前小漲",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "盤前，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 SpaceX（SPCX）盤前漲 1.65%；本期未確認代號對應。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "合併破局，SpaceX 側盤前小漲。",
+      "sources": [
+       {
+        "title": "Investing.com 盤前movers（單一來源，文內數字與報價表不一致）",
+        "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "週三 12/9：聯準會與加拿大央行決議",
+   "detail": "市場定價加拿大央行升息約 89%、聯準會約 94%（iux24，單一來源）；PreMarket Daily 則稱聯準會「持平或升息」尚有分歧。"
+  },
+  {
+   "text": "10 年期美債殖利率約 5.03%",
+   "detail": "來源提醒若突破 5.10% 對成長股不利。"
+  },
+  {
+   "text": "WTI 約 84.3 美元，+1.4%；Brent 約 +1%",
+   "detail": "中東油輪遇襲與供應疑慮。"
+  },
+  {
+   "text": "黃金約 3,773 美元",
+   "detail": "自兩週高點回落。單一來源。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/7 盤後 16:53；明日 12/8 盤前 08:23",
+ "sources": [
+  {
+   "title": "PreMarket Daily",
+   "url": "https://premarketdaily.com/2026/12/07/jobs-shock-nvidias-filing-crisis-and-a-fed-decision-collide-in-one-week/"
+  },
+  {
+   "title": "iux24",
+   "url": "https://www.iux24.com/news/tsx-futures-rise-as-higher-oil-prices-offset-gold-losses-ahead-of-central-bank-meetings-20261207/"
+  },
+  {
+   "title": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+  }
+ ]
+}
