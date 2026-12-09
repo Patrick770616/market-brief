@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-09-pre",
+ "edition": "pre",
+ "date": "2026-12-09",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "-1.11%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.61%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "-0.45%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "-0.08%"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "加拿大央行與聯準會今日決議、預期各升息 25 基點；美股期指走低、晶片股承壓",
+  "headline_en": "Bank of Canada and Fed decide today, each expected to hike 25 bp; US futures slip as chip stocks weigh",
+  "body": "加拿大央行預計美東 9:45 公布決議，預期由 2.50% 升至 2.75%；聯準會稍後公布，同樣預期升息 25 基點。Nasdaq 100 期指約 -1.11%、S&P 500 -0.61%、道瓊 -0.45%（5:17 ET）；TSX 期指約 -0.08%。輝達延後的 10-Q 今日到期，盤前約 -1%；Broadcom 與 Adobe 盤後公布財報。週二收盤：TSX +0.36%（約 35,425，推算值）、S&P 500 7,257.08（+0.48%）、Nasdaq 24,026.11（+0.84%）。"
+ },
+ "points": [
+  {
+   "zh": "加拿大央行（9:45 ET）與聯準會今日決議，市場預期各升息 25 基點。",
+   "en": "Bank of Canada (9:45 ET) and the Fed decide today; both expected to hike 25 bp."
+  },
+  {
+   "zh": "輝達 10-Q 今日到期；Broadcom、Adobe 盤後財報；Lululemon 盤前約 -8.7%。",
+   "en": "Nvidia 10-Q due today; Broadcom and Adobe report after the close; Lululemon about -8.7% pre-market."
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "10-Q 今日到期，盤前約 -1%",
+     "verdict": "",
+     "change": "約 -1%（盤前）",
+     "detail": {
+      "headline": "輝達 10-Q 今日到期",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "公司因評估內部控制延後提交 10-Q，期限為今日；另面臨出口管制的外界關注。盤前約 -1%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；盤前價可能變動",
+      "plain": "報告今天必須交出，結果會影響股價。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（KFGO，盤前 5:17 ET）",
+        "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "note": "盤前約 -2.1%",
+     "verdict": "",
+     "change": "約 -2.1%（盤前）",
+     "detail": {
+      "headline": "AMD 盤前走弱",
+      "name_en": "Advanced Micro Devices",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "晶片股盤前普遍走低（Micron 約 -2.6%）。本期無公司自身消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "晶片股再度承壓。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（KFGO，盤前 5:17 ET）",
+        "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "note": "盤前約 -2%；今日盤後公布財報",
+     "verdict": "",
+     "change": "約 -2%（盤前）",
+     "detail": {
+      "headline": "Broadcom 今日盤後公布財報",
+      "name_en": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 Broadcom 將於今日收盤後公布季報；本期未取得市場預估。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得預估；單一來源",
+      "plain": "今天收盤後公布財報，是 AI 晶片的重要風向。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（KFGO，盤前 5:17 ET）",
+        "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "LULU",
+     "name": "Lululemon",
+     "note": "退出鞋類、下調全年營收預期，盤前約 -8.7%",
+     "verdict": "",
+     "change": "約 -8.7%（盤前）",
+     "detail": {
+      "headline": "Lululemon 下調全年營收預期",
+      "name_en": "Lululemon Athletica Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱公司將退出鞋類業務，並下調全年營收預期。本期未取得具體數字。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；未取得具體預期數字",
+      "plain": "公司砍了今年營收預期，股價大跌。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（KFGO，盤前 5:17 ET）",
+        "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞；今日加拿大央行決議",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得個別消息；加拿大央行升息預期可能影響銀行股情緒。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息，留意央行決議。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "週二收 135.13 美元（+5.40%）",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得盤前表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "週二收盤據報 135.13 美元、+5.40%；今日盤前表現未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "沒有新消息。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（KFGO，盤前 5:17 ET）",
+        "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "加拿大央行 9:45 ET 公布決議，預期升息 25 基點至 2.75%",
+   "detail": "目前利率 2.50%，10/末已升息；總裁記者會約 10:30 ET（FinScans 時間換算，單一來源）。"
+  },
+  {
+   "text": "聯準會預期升息 25 基點（今年第二次升息）",
+   "detail": "StoneX 預期點陣圖中位數顯示明年再升兩次；記者會為焦點（Reuters 轉載）。"
+  },
+  {
+   "text": "今日盤後：Broadcom、Adobe 財報",
+   "detail": "週四美國 11 月 CPI。"
+  },
+  {
+   "text": "黃金現貨約 +0.6%",
+   "detail": "連兩日下跌後反彈；銅 +0.5%、銀 +0.4%（iux24，單一來源）。"
+  },
+  {
+   "text": "原油盤前小跌",
+   "detail": "美國原油與燃油庫存高於預期，中東供應中斷持續（iux24）。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/9 盤後 16:53；明日 12/10 盤前 08:23（美國 11 月 CPI）",
+ "sources": [
+  {
+   "title": "Reuters（KFGO）",
+   "url": "https://kfgo.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+  },
+  {
+   "title": "iux24",
+   "url": "https://www.iux24.com/news/tsx-futures-hold-steady-as-investors-brace-for-federal-reserve-and-bank-of-canada-rate-decisions-20261209/"
+  },
+  {
+   "title": "FinScans",
+   "url": "https://finscans.com/news/2026/12/09/bank-of-canada-set-for-25-basis-point-rate-hike-to-275-on"
+  }
+ ]
+}
