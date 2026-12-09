@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-09-post",
+ "edition": "post",
+ "date": "2026-12-09",
+ "time": "16:53",
+ "updated": "16:53 多倫多",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "+0.72%"
+  },
+  {
+   "name": "道瓊",
+   "change": "約 持平"
+  },
+  {
+   "name": "S&P 500",
+   "change": "約 持平"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "約 +0.15%"
+  }
+ ],
+ "lead": {
+  "tag": "盤後",
+  "headline": "加拿大央行與聯準會雙雙升息 25 基點，TSX 漲 0.72% 收 35,679；美股收平",
+  "headline_en": "Bank of Canada and Fed both hike 25 bp; TSX gains 0.72% to 35,679 while US stocks end flat",
+  "body": "加拿大央行升息至 2.75%（連續第二次），並刪除 10 月「可能需要進一步升息」的措辭；市場視為偏鴿的升息，TSX 收 35,679.24（+0.72%）。聯準會升息 25 基點至 4.00%–4.25%（今年第二次），點陣圖中位數顯示 2027 年至少再升兩次。美股收平：S&P 500 約 7,258（+0.01%）、道瓊約 50,735（-0.01%）、Nasdaq 約 24,063（+0.2%）；10 年期殖利率約 4.98%。輝達延後的 10-Q 今日到期，截至收盤未取得是否已提交的確認。"
+ },
+ "points": [
+  {
+   "zh": "加拿大央行升息至 2.75%；聯準會升至 4.00%–4.25%，預期 2027 年再升至少兩次。",
+   "en": "Bank of Canada hikes to 2.75%; Fed to 4.00%–4.25% and signals at least two more hikes in 2027."
+  },
+  {
+   "zh": "TSX +0.72% 收 35,679.24；美股收平。",
+   "en": "TSX +0.72% to 35,679.24; US stocks flat."
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "10-Q 今日到期；盤中小漲，是否已提交待確認",
+     "verdict": "",
+     "change": "盤中約 +2%（非收盤）",
+     "detail": {
+      "headline": "輝達 10-Q 期限當日",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤中快照，未取得收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱公司預計於美東 5:30 pm 前發布第三季詳細財報，但截至來源時間未確認已提交；盤中股價小幅上漲，結束連續下跌的態勢。收盤價與提交結果本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "是否提交、收盤價均未取得；單一來源",
+      "plain": "報告今天到期，是否準時交出要等官方確認。",
+      "sources": [
+       {
+        "title": "Yahoo Finance（盤中，非收盤）",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "盤中大漲逾 8%，因 CHIPS 法案相關限制到期",
+     "verdict": "",
+     "change": "盤中逾 +8%（非收盤）",
+     "detail": {
+      "headline": "Micron 盤中大漲",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤中快照",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱與 CHIPS 法案資金掛鉤的庫藏股限制到期後，股價盤中上漲逾 8%；收盤幅度未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "限制解除，公司可以買回自家股票，股價大漲。",
+      "sources": [
+       {
+        "title": "Yahoo Finance（盤中，非收盤）",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞；加拿大央行升息",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得個別消息或收盤表現；央行升息屬偏鴿，TSX 整體收高。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "本期未取得收盤表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得收盤表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "週二收盤據報 135.13 美元（+5.40%）；今日表現未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有新消息。",
+      "sources": []
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "加拿大央行升息 25 基點至 2.75%，連續第二次升息",
+   "detail": "刪除 10 月「可能需進一步升息」的措辭；Macklem 稱升息是撤回經濟不再需要的刺激。下次決議 2027/1/27。10 月 CPI 3.1%。"
+  },
+  {
+   "text": "聯準會升息 25 基點至 4.00%–4.25%（今年第二次）",
+   "detail": "點陣圖中位數：2027 年至少再升兩次，並預測 2028–2029 降息。主席 Warsh 表示優先目標是壓低通膨（Kiplinger，單一來源）。"
+  },
+  {
+   "text": "美國 10 年期殖利率約 4.98%",
+   "detail": "殖利率曲線趨平（單一來源）。"
+  },
+  {
+   "text": "週四：美國 11 月 CPI；週一 12/14：加拿大 11 月 CPI",
+   "detail": "Broadcom、Adobe 今日盤後財報，結果本期未取得。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "明日 12/10 盤前 08:23 與盤後 16:53（美國 11 月 CPI）",
+ "sources": [
+  {
+   "title": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/canada-markets/tsx-composite-rises-on-wednesday-as-canadian-equities-post-solid-gains/"
+  },
+  {
+   "title": "Mugglehead",
+   "url": "https://mugglehead.com/bank-of-canada-raises-policy-rate-2-75-december-2026/"
+  },
+  {
+   "title": "Kiplinger",
+   "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  }
+ ]
+}
