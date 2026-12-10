@@ -1,0 +1,247 @@
+{
+ "id": "2026-12-10-pre",
+ "edition": "pre",
+ "date": "2026-12-10",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "約 -0.7%～-0.96%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "約 -0.5%～-0.6%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "約 -0.7%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "約 -0.64%"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "Fed 點陣圖偏鷹、美股期指走低；美國 11 月 CPI 今日 8:30 公布；Broadcom 財報亮眼、Adobe 指引不足",
+  "headline_en": "Futures slide after hawkish Fed projections; US CPI at 8:30 ET; Broadcom beats, Adobe guides light",
+  "body": "Fed 點陣圖暗示 2027 年再升息兩至三次，美股期指走低（各來源早盤幅度略有不同）；TSX 期指約 -0.64%，金銀銅下跌。Broadcom 第四財季營收 354.4 億美元（+97%），次季指引 387 億美元並宣布 200 億美元回購，盤前約 +1.7%～+2.4%。Adobe 財報符合預期但 2027 財年指引不及預期，盤前約 -5.6%～-6.2%。輝達已提交延後的 10-Q（單一來源）。週三收盤：TSX 35,679.24（+0.72%）、S&P 500 約 7,258、Nasdaq 約 24,063。"
+ },
+ "points": [
+  {
+   "zh": "美國 11 月 CPI 今日 8:30 ET 公布；單一來源預期整體月減 0.1%、年增 3.7%，核心月增 0.3%。",
+   "en": "US November CPI at 8:30 ET; one source sees headline -0.1% m/m, 3.7% y/y, core +0.3% m/m."
+  },
+  {
+   "zh": "Broadcom 營收年增 97% 並加碼回購；Adobe 指引不及預期；輝達 10-Q 已交。",
+   "en": "Broadcom revenue +97% with a new buyback; Adobe guidance light; Nvidia has filed its 10-Q."
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "note": "第四財季營收 354.4 億美元（+97%），次季指引 387 億，回購 200 億，盤前約 +1.7%～+2.4%",
+     "verdict": "beat",
+     "change": "約 +1.7%～+2.4%（盤前）",
+     "detail": {
+      "headline": "Broadcom 營收年增近一倍，宣布回購",
+      "name_en": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前 321.64–324.00 美元（兩來源）",
+      "revenue": "354.4 億美元（+97%）",
+      "eps": "",
+      "summary": "來源稱第四財季營收 354.4 億美元、年增 97%，為近十年最快；次季營收指引約 387 億美元；宣布 200 億美元庫藏股。來源稱結果全面優於預期，但未提供 EPS 與預估數字。",
+      "guidance": "次季營收約 387 億美元",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得 EPS 與預估；單一轉述來源",
+      "plain": "AI 晶片需求強勁，公司賺得比去年多一倍，還要買回股票。",
+      "sources": [
+       {
+        "title": "TradingKey（盤前，單一來源）",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ADBE",
+     "name": "Adobe",
+     "note": "財報符合預期但 2027 財年指引不及預期，盤前約 -5.6%～-6.2%",
+     "verdict": "miss",
+     "change": "約 -5.6%～-6.2%（盤前）",
+     "detail": {
+      "headline": "Adobe 指引不足，盤前下跌",
+      "name_en": "Adobe Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前 195.15–196.42 美元",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱第四季符合預期、創紀錄的財年營收與營運現金流，但 2027 財年指引低於預期；選擇權原先隱含約 8.1% 波動。本期未取得營收與 EPS 數字。",
+      "guidance": "2027 財年指引低於預期（數字未取得）",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得營收與 EPS；指引差距未取得",
+      "plain": "現在賺得不錯，但對明年的展望比市場期待低，所以股價跌。",
+      "sources": [
+       {
+        "title": "Unusual Whales（7:46 ET 盤前）",
+        "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+       },
+       {
+        "title": "TradingKey（盤前，單一來源）",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "已提交延後的 10-Q；盤前約 +0.8%",
+     "verdict": "",
+     "change": "約 +0.8%（盤前）",
+     "detail": {
+      "headline": "輝達已提交 10-Q，消除合規不確定性",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前 133.85 美元",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱輝達已提交延後的季報，並將 CEO 黃仁勳基本薪資降至 1 美元；前一日收盤 +2.28%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；10-Q 內容未取得",
+      "plain": "報告交了，最大的不確定性解除。",
+      "sources": [
+       {
+        "title": "TradingKey（盤前，單一來源）",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "前一日大漲逾 11%，盤前約 -1.2%",
+     "verdict": "",
+     "change": "約 -1.2%（盤前）",
+     "detail": {
+      "headline": "Micron 大漲後盤前小跌",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前 729.99 美元",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱前一日因庫藏股鎖定期到期大漲逾 11%；盤前回吐約 1.2%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "大漲後小幅回吐。",
+      "sources": [
+       {
+        "title": "TradingKey（盤前，單一來源）",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得個別消息；TSX 期指走低。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "本期未取得盤前表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得盤前表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "本期未取得 SPCX 盤前消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有新消息。",
+      "sources": []
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "美國 11 月 CPI 今日 8:30 ET；初領失業金預期 19 萬",
+   "detail": "單一來源預期：整體月減 0.1%（前值 +0.4%）、年增 3.7%；核心月增 0.3%、年增 2.9%。此預期未交叉核對。"
+  },
+  {
+   "text": "Fed 升息至 4.00%–4.25%，點陣圖：2027 年底中位數 4.6%，暗示再升息兩至三次",
+   "detail": "主席 Warsh 稱通膨仍高於 2% 目標（TradingKey）。"
+  },
+  {
+   "text": "黃金 -1.4%（自三週高點）、白銀 -3.1%、銅約 -1%；Brent -0.4%",
+   "detail": "iux24（單一來源）。"
+  },
+  {
+   "text": "今日盤後：Costco 財報；Ciena 盤前約 -5.2%（財報前）",
+   "detail": "Costco 選擇權隱含波動約 2.9%。"
+  },
+  {
+   "text": "加拿大：下週一 12/14 公布 11 月 CPI",
+   "detail": "加拿大央行下次決議 2027/1/27。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/10 盤後 16:53；明日 12/11 盤前 08:23",
+ "sources": [
+  {
+   "title": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+  },
+  {
+   "title": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+  },
+  {
+   "title": "iux24",
+   "url": "https://www.iux24.com/news/tsx-futures-decline-as-metal-and-oil-prices-fall-following-federal-reserve-rate-hike-20261210/"
+  }
+ ]
+}
