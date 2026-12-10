@@ -1,0 +1,338 @@
+{
+ "id": "2026-12-10-post",
+ "edition": "post",
+ "date": "2026-12-10",
+ "time": "16:53",
+ "updated": "16:53 多倫多",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "-2.34%"
+  },
+  {
+   "name": "道瓊",
+   "change": "-3.13%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "-2.91%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "-3.03%"
+  }
+ ],
+ "lead": {
+  "tag": "盤後",
+  "headline": "CPI 偏高、Fed 偏鷹與 AI 融資疑慮，美股重挫約 3%、道瓊跌逾 1,500 點；TSX 跌 2.34% 收 34,846",
+  "headline_en": "Sticky CPI, hawkish Fed and AI funding worries hit Wall Street: Dow -3.13%, S&P 500 -2.91%; TSX -2.34% to 34,846",
+  "body": "道瓊收 49,148.59（-1,586.58，-3.13%）、S&P 500 收 7,046.57（-2.91%）、Nasdaq 23,334.34（-3.03%）。美國 11 月 CPI 整體月減 0.1%、年增 3.7%，核心年增 2.9%；市場在 Fed 週三升息後更擔心升息路徑，期貨隱含 1 月再升息機率約 80%（單一來源）。10 年期殖利率約 4.93%，VIX 升至 26.23。TSX 收 34,845.65（-2.34%），貴金屬與科技股領跌，金價約 -2.3%。Broadcom 收漲 1.99%，Adobe 收跌 1.96%；Costco 盤後財報結果未取得。"
+ },
+ "points": [
+  {
+   "zh": "美股三大指數跌約 3%，道瓊跌 1,587 點，為 11 月初以來最差一天；TSX -2.34%。",
+   "en": "US indexes fall about 3%, with the Dow down 1,587 points; TSX -2.34%."
+  },
+  {
+   "zh": "CPI 整體月減 0.1%、年增 3.7%；金價約 -2.3%、比特幣約 -5.3%。",
+   "en": "CPI -0.1% m/m, 3.7% y/y; gold about -2.3%, bitcoin about -5.3%."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "ABX",
+     "name": "Barrick Mining",
+     "note": "金價下跌，正午約 -4.5% 至 50.18 加元",
+     "verdict": "",
+     "change": "正午約 -4.5%（盤中）",
+     "detail": {
+      "headline": "Barrick 隨金價大跌",
+      "name_en": "Barrick Mining Corporation",
+      "exchange": "TSX",
+      "change_note": "正午盤中，非收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "材料類股領跌，金價自三週高點回落；本期未取得收盤價。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "金價大跌，金礦股一起下跌。",
+      "sources": [
+       {
+        "title": "The Library（正午，盤中）",
+        "url": "https://thelibraryestate.com/canada-markets-mid-afternoon-update-tsx-down-more-than-700-points-as-miners-deepen-their-slide-dec-10-2026/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "AEM",
+     "name": "Agnico Eagle Mines",
+     "note": "正午約 -6.05% 至 248.89 加元",
+     "verdict": "",
+     "change": "正午約 -6.05%（盤中）",
+     "detail": {
+      "headline": "Agnico Eagle 隨金價下跌",
+      "name_en": "Agnico Eagle Mines Limited",
+      "exchange": "TSX",
+      "change_note": "正午盤中，非收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "與其他金礦股同步下跌；收盤幅度未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "金價下跌拖累金礦股。",
+      "sources": [
+       {
+        "title": "The Library（正午，盤中）",
+        "url": "https://thelibraryestate.com/canada-markets-mid-afternoon-update-tsx-down-more-than-700-points-as-miners-deepen-their-slide-dec-10-2026/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "WPM",
+     "name": "Wheaton Precious Metals",
+     "note": "正午約 -6.11% 至 192.87 加元",
+     "verdict": "",
+     "change": "正午約 -6.11%（盤中）",
+     "detail": {
+      "headline": "Wheaton 隨貴金屬下跌",
+      "name_en": "Wheaton Precious Metals Corp.",
+      "exchange": "TSX",
+      "change_note": "正午盤中，非收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "貴金屬權利金公司同步重挫；收盤幅度未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "貴金屬價格大跌，股價受壓。",
+      "sources": [
+       {
+        "title": "The Library（正午，盤中）",
+        "url": "https://thelibraryestate.com/canada-markets-mid-afternoon-update-tsx-down-more-than-700-points-as-miners-deepen-their-slide-dec-10-2026/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "note": "財報優於預期，收漲 1.99%",
+     "verdict": "beat",
+     "change": "+1.99%",
+     "detail": {
+      "headline": "Broadcom 逆勢收高",
+      "name_en": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤",
+      "revenue": "約 354 億美元（+97%）",
+      "eps": "",
+      "summary": "第四財季營收約 354 億美元、年增 97%；2027 財年第一季營收指引約 387 億美元。",
+      "guidance": "2027 財年第一季營收約 387 億美元",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得 EPS 與預估數字",
+      "plain": "AI 晶片需求強，大盤重挫仍收漲。",
+      "sources": [
+       {
+        "title": "StockTitan 收盤",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ADBE",
+     "name": "Adobe",
+     "note": "2027 財年目標偏保守，收跌 1.96%",
+     "verdict": "",
+     "change": "-1.96%",
+     "detail": {
+      "headline": "Adobe 收跌，跌幅比盤前小",
+      "name_en": "Adobe Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤（盤前曾約 -5.6%～-6.2%）",
+      "revenue": "",
+      "eps": "",
+      "summary": "2027 財年目標為年度經常性收入成長約 3%，創意訂閱營收大致持平。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得營收與 EPS 數字",
+      "plain": "公司預期明年成長趨緩，股價下跌但比盤前少。",
+      "sources": [
+       {
+        "title": "StockTitan 收盤",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "延後提交的 10-Q 揭露調查與主管風險；收盤價未取得",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "10-Q 揭露 SEC、DOJ 調查及黃仁勳離任風險",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "收盤價與漲跌幅未取得",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱延後提交的 10-Q 將黃仁勳可能離任列為風險，並揭露 SEC 與司法部調查。本期未取得收盤表現。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；收盤價未取得",
+      "plain": "報告交了，但裡面列出調查與主管風險。",
+      "sources": [
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic（來源所列代號）",
+     "note": "收 116.20 美元，-1.92%",
+     "verdict": "",
+     "change": "-1.92%",
+     "detail": {
+      "headline": "Anthropic 收跌",
+      "name_en": "Anthropic（依來源）",
+      "exchange": "NASDAQ",
+      "change_note": "收盤，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱其約 21% 流通股將於 12/15 可出售；另稱供應商 Nscale 一座資料中心開始「受控縮減」，使其約 450 億美元的承諾存疑（單一來源）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "AI 融資疑慮加深，股價下跌。",
+      "sources": [
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞；未取得收盤表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得個別消息或收盤表現；TSX 整體 -2.34%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "收 139.22 美元，+0.90%",
+     "verdict": "",
+     "change": "+0.90%",
+     "detail": {
+      "headline": "SPCX 逆勢小漲",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "收盤，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱收 139.22 美元、+0.90%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "大盤重挫仍小漲。",
+      "sources": [
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "美國 11 月 CPI：整體月減 0.1%、年增 3.7%；核心月增 0.2%、年增 2.9%",
+   "detail": "機票價格年增 29.7%。分析認為語氣比數字更讓市場擔憂（Vista Global）。"
+  },
+  {
+   "text": "10 年期殖利率約 4.93%；VIX 26.23（+26.5%）",
+   "detail": "美元指數創 2025 年 3 月以來新高；期貨隱含 1 月再升息機率約 80%（單一來源）。"
+  },
+  {
+   "text": "黃金約 3,713 美元（-2.3%）；原油 81.40 美元（-0.7%）",
+   "detail": "加幣約 69.5 美分（正午）。"
+  },
+  {
+   "text": "比特幣約 47,357 美元，-5.3%",
+   "detail": "單一來源。"
+  },
+  {
+   "text": "下週一 12/14 加拿大 11 月 CPI；12/15 Anthropic 部分股票可出售",
+   "detail": "Costco 盤後財報結果本期未取得。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "明日 12/11 盤前 08:23 與盤後 16:53",
+ "sources": [
+  {
+   "title": "Vista Global",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  },
+  {
+   "title": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+  },
+  {
+   "title": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-234-5080441"
+  },
+  {
+   "title": "The Library",
+   "url": "https://thelibraryestate.com/canada-markets-mid-afternoon-update-tsx-down-more-than-700-points-as-miners-deepen-their-slide-dec-10-2026/"
+  }
+ ]
+}
