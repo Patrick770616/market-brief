@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-11-post",
+ "edition": "post",
+ "date": "2026-12-11",
+ "time": "16:53",
+ "updated": "16:53 多倫多",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "-0.38%"
+  },
+  {
+   "name": "道瓊",
+   "change": "-0.31%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "+0.28%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "+1.09%"
+  }
+ ],
+ "lead": {
+  "tag": "盤後",
+  "headline": "晶片股反彈 4.2%、Nasdaq 漲 1.1%，但油價重挫約 6% 拖累道瓊與 TSX；TSX 收 34,712（-0.38%）",
+  "headline_en": "Chips rebound 4.2% and the Nasdaq gains 1.1%, but oil's ~6% plunge drags the Dow and the TSX (-0.38%)",
+  "body": "S&P 500 收 7,066.17（+0.28%）、道瓊 48,993.88（-0.31%）、Nasdaq 23,587.96（+1.09%）；本週 S&P 500 -3.2%、道瓊 -3.5%、Nasdaq -2.5%。費半指數 +4.24%，Broadcom +8.7%、Micron +6.6%、輝達 +1.6%。1 月 WTI 約 77 美元（約 -6%），Exxon -5.3%、Chevron -5.5%。TSX 收 34,711.97（-0.38%），本週 -2.11%；能源股領跌，Shopify 與 Air Canada 大漲。10 年期殖利率降至 4.88%。"
+ },
+ "points": [
+  {
+   "zh": "費半 +4.24%、Nasdaq +1.09%；油價約 -6%，道瓊 -0.31%、TSX -0.38%。",
+   "en": "SOX +4.24%, Nasdaq +1.09%; oil about -6%, Dow -0.31%, TSX -0.38%."
+  },
+  {
+   "zh": "本週：TSX -2.11%、S&P 500 -3.2%、道瓊 -3.5%、Nasdaq -2.5%。",
+   "en": "Week: TSX -2.11%, S&P 500 -3.2%, Dow -3.5%, Nasdaq -2.5%."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "SHOP",
+     "name": "Shopify",
+     "note": "大漲約 10.3%，TSX 漲幅居前",
+     "verdict": "",
+     "change": "約 +10.3%",
+     "detail": {
+      "headline": "Shopify 大漲，原因本期未取得",
+      "name_en": "Shopify Inc.",
+      "exchange": "TSX",
+      "change_note": "榜單數字（正文為早盤）",
+      "revenue": "",
+      "eps": "",
+      "summary": "列為當日 TSX 漲幅第二；Shopify 早盤即上漲，本期未取得原因。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；原因未取得",
+      "plain": "股價大漲，原因本期未取得。",
+      "sources": [
+       {
+        "title": "MarketScreener（TSX 收盤與排行）",
+        "url": "https://www.marketscreener.com/news/tsx-extends-slide-on-lower-oil-prices-fed-tightening-fears-ce7850d8d081f521"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "AC",
+     "name": "Air Canada",
+     "note": "油價下跌，約 +7.8%",
+     "verdict": "",
+     "change": "約 +7.8%",
+     "detail": {
+      "headline": "Air Canada 受惠於油價下跌",
+      "name_en": "Air Canada",
+      "exchange": "TSX",
+      "change_note": "榜單數字",
+      "revenue": "",
+      "eps": "",
+      "summary": "油價大跌降低燃油成本預期，航空股走強；本期無公司自身消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "油價便宜，航空公司成本降低。",
+      "sources": [
+       {
+        "title": "MarketScreener（TSX 收盤與排行）",
+        "url": "https://www.marketscreener.com/news/tsx-extends-slide-on-lower-oil-prices-fed-tightening-fears-ce7850d8d081f521"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "IPCO",
+     "name": "International Petroleum",
+     "note": "油價重挫，約 -9.8%",
+     "verdict": "",
+     "change": "約 -9.8%",
+     "detail": {
+      "headline": "能源股重挫",
+      "name_en": "International Petroleum Corporation",
+      "exchange": "TSX",
+      "change_note": "榜單數字",
+      "revenue": "",
+      "eps": "",
+      "summary": "列為當日 TSX 跌幅最大；Vermilion 約 -7.8%、Baytex 約 -7.4%，能源類股指數早盤約 -4.7%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "油價大跌，石油公司股價下跌。",
+      "sources": [
+       {
+        "title": "MarketScreener（TSX 收盤與排行）",
+        "url": "https://www.marketscreener.com/news/tsx-extends-slide-on-lower-oil-prices-fed-tightening-fears-ce7850d8d081f521"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "note": "晶片反彈，收漲 8.7% 至 350.80",
+     "verdict": "",
+     "change": "+8.7%",
+     "detail": {
+      "headline": "Broadcom 大漲",
+      "name_en": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤",
+      "revenue": "",
+      "eps": "",
+      "summary": "費半 +4.24%；Broadcom 繼昨日財報後續漲。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "晶片股大反彈。",
+      "sources": [
+       {
+        "title": "The Company Chronicle 收盤",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "收漲 1.6% 至 127.53",
+     "verdict": "",
+     "change": "+1.6%",
+     "detail": {
+      "headline": "輝達小幅反彈",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "收盤",
+      "revenue": "",
+      "eps": "",
+      "summary": "隨晶片股小幅反彈；Micron +6.6%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "晶片股回升。",
+      "sources": [
+       {
+        "title": "The Company Chronicle 收盤",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "XOM",
+     "name": "Exxon Mobil",
+     "note": "油價重挫，收跌 5.3%",
+     "verdict": "",
+     "change": "-5.3%",
+     "detail": {
+      "headline": "能源股重挫",
+      "name_en": "Exxon Mobil Corporation",
+      "exchange": "NYSE",
+      "change_note": "收盤",
+      "revenue": "",
+      "eps": "",
+      "summary": "Chevron -5.5%，能源 ETF（XLE）-4.8%；1 月 WTI 約 77 美元，較週四的約 82 美元下跌約 6%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "油價大跌，石油公司股價受壓。",
+      "sources": [
+       {
+        "title": "The Company Chronicle 收盤",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "COST",
+     "name": "Costco",
+     "note": "財報優於預期；收盤表現未取得",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 Costco 股價反應",
+      "name_en": "Costco Wholesale Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "收盤表現未取得",
+      "revenue": "",
+      "eps": "",
+      "summary": "盤前來源稱財報優於預期；營收、EPS 與股價反應本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得具體數字",
+      "plain": "財報據稱不錯，細節未確認。",
+      "sources": []
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞；未取得收盤表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "未取得個別消息或收盤表現。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "本期未取得收盤表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得收盤表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "昨日收 139.22 美元（+0.90%）；今日表現未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有新消息。",
+      "sources": []
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "1 月 WTI 約 77 美元，約 -6%（自約 82 美元）",
+   "detail": "四個月低點；油價下跌與中東局勢緩和有關（盤前來源）。"
+  },
+  {
+   "text": "美國公債殖利率：10 年期 4.88%（前 4.93%）、2 年期 4.74%、30 年期 5.26%",
+   "detail": "Treasury 殖利率曲線。"
+  },
+  {
+   "text": "黃金期貨約 3,750 美元，約 +0.1%",
+   "detail": "另一來源稱現貨約 3,726，數字略有差異。"
+  },
+  {
+   "text": "本週：S&P 500 -3.2%、道瓊 -3.5%、Nasdaq -2.5%、TSX -2.11%",
+   "detail": "費半本週 -2.1%。"
+  },
+  {
+   "text": "下週：週一 12/14 加拿大 11 月 CPI；12/15 Anthropic 部分股票可出售",
+   "detail": "比特幣、Costco 反應本期未取得。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "下週一 12/14 盤前 08:23 與盤後 16:53",
+ "sources": [
+  {
+   "title": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+  },
+  {
+   "title": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/tsx-extends-slide-on-lower-oil-prices-fed-tightening-fears-ce7850d8d081f521"
+  }
+ ]
+}
