@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-14-post",
+ "edition": "post",
+ "date": "2026-12-14",
+ "time": "16:53",
+ "updated": "16:53 多倫多",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "約 -0.7%（盤中）"
+  },
+  {
+   "name": "道瓊",
+   "change": "-1.01%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "-1.15%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "-1.18%"
+  }
+ ],
+ "lead": {
+  "tag": "盤後",
+  "headline": "早盤漲幅消失，S&P 500 與道瓊重回修正區（較高點跌逾 10%）；加拿大 11 月 CPI 降至 2.4%；Oracle 盤後財報優於預期",
+  "headline_en": "Early gains vanish as S&P 500 and Dow slip back into correction; Canada CPI cools to 2.4%; Oracle beats after the bell",
+  "body": "S&P 500 收 6,984.58（-1.15%）、道瓊 48,499.55（-1.01%）、Nasdaq 23,308.75（-1.18%）；S&P 500 與道瓊較高點跌逾 10%，為 11/20 以來首次重回修正區，JPMorgan -2.9%。加拿大 11 月 CPI 年增降至 2.4%（10 月 3.1%），整體月減 0.6%（預期 -0.4%），核心指標均低於預期，10 年期政府債殖利率降約 4 個基點。TSX 收盤點位本期未取得；午後報價約 34,476（-0.68%），材料股約 -2.2%，能源與科技股上漲。Oracle 第二財季營收 220.9 億美元（+38%）、調整後 EPS 2.04 美元，皆優於預期，盤後約 +3%～+4%，但自由現金流為 -244 億美元。"
+ },
+ "points": [
+  {
+   "zh": "加拿大 11 月 CPI 年增 2.4%（前 3.1%）、月減 0.6%，低於預期；TSX 午後約 -0.7%（非收盤）。",
+   "en": "Canada CPI cools to 2.4% y/y, -0.6% m/m, below forecasts; TSX about -0.7% mid-afternoon (not the close)."
+  },
+  {
+   "zh": "S&P 500 -1.15%、道瓊 -1.01%，重回修正區；Oracle 盤後優於預期。",
+   "en": "S&P 500 -1.15% and Dow -1.01% slip back into correction; Oracle beats after the bell."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "EFX",
+     "name": "Enerflex",
+     "note": "Raymond James 升評，盤中約 +3.6% 至 28.53 加元",
+     "verdict": "",
+     "change": "約 +3.6%（盤中）",
+     "detail": {
+      "headline": "Enerflex 獲升評",
+      "name_en": "Enerflex Ltd.",
+      "exchange": "TSX",
+      "change_note": "盤中，非收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 Raymond James 調升評級；當日能源股偏強（能源類約 +1.2%～+1.4%）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "分析師調升評等，股價上漲。",
+      "sources": [
+       {
+        "title": "Motley Fool Canada（盤中）",
+        "url": "https://www.fool.ca/2026/12/14/tsx-today-mining-stocks-drag-canadian-stocks-lower-despite-cooling-inflation/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "BDGI",
+     "name": "Badger Infrastructure Solutions",
+     "note": "National Bank 降評，盤中約 -4.2% 至 81.15 加元",
+     "verdict": "",
+     "change": "約 -4.2%（盤中）",
+     "detail": {
+      "headline": "Badger 遭降評",
+      "name_en": "Badger Infrastructure Solutions Inc.",
+      "exchange": "TSX",
+      "change_note": "盤中，非收盤價",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 National Bank 調降評級。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字；單一來源",
+      "plain": "分析師調降評等，股價下跌。",
+      "sources": [
+       {
+        "title": "Motley Fool Canada（盤中）",
+        "url": "https://www.fool.ca/2026/12/14/tsx-today-mining-stocks-drag-canadian-stocks-lower-despite-cooling-inflation/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "ORCL",
+     "name": "Oracle",
+     "note": "第二財季營收與 EPS 優於預期；盤後約 +3%～+4%，但自由現金流 -244 億美元",
+     "verdict": "beat",
+     "change": "盤後約 +3%～+4%",
+     "detail": {
+      "headline": "Oracle 財報優於預期，但現金流大幅為負",
+      "name_en": "Oracle Corporation",
+      "exchange": "NYSE",
+      "change_note": "常規盤 +1.5%；盤後約 101.79 美元",
+      "revenue": "220.9 億美元（+38%）",
+      "eps": "調整後 2.04 美元",
+      "summary": "營收 220.9 億美元（+38%）、雲端基礎設施營收 +146%、調整後 EPS 2.04 美元，皆優於預期；資本支出預測維持 900–950 億美元，但自由現金流為 -244 億美元。",
+      "guidance": "資本支出 900–950 億美元（維持）",
+      "dividend": "",
+      "management": "",
+      "risks": "自由現金流轉為大額負值；預估數字未取得",
+      "plain": "營收與獲利都比預期好，但花錢速度快，現金流為負。",
+      "sources": [
+       {
+        "title": "The Company Chronicle 收盤",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+       },
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic（來源所列代號）",
+     "note": "收 123.21 美元，+1.29%；鎖定期週二到期",
+     "verdict": "",
+     "change": "+1.29%",
+     "detail": {
+      "headline": "Anthropic 收漲，鎖定期明日到期",
+      "name_en": "Anthropic（依來源）",
+      "exchange": "NASDAQ",
+      "change_note": "收盤，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "盤前一度下跌，收盤轉漲；約 3 億股將於週二可交易。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "盤前跌、收盤漲，明天有大批股票解禁。",
+      "sources": [
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "盤中由 +6.6% 轉為 -2.3%，收盤未取得；週四盤後財報",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "Micron 盤中劇烈震盪",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤未取得",
+      "revenue": "",
+      "eps": "",
+      "summary": "盤中大幅反轉，反映科技股早盤漲幅消失；將於週四盤後公布財報。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "收盤價未取得",
+      "plain": "早盤大漲、尾盤翻黑，週四有財報。",
+      "sources": [
+       {
+        "title": "The Company Chronicle 收盤",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+       },
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期未取得收盤表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "午後金融股偏弱；RY 個別表現未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": []
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "收 144.95 美元，+1.51%",
+     "verdict": "",
+     "change": "+1.51%",
+     "detail": {
+      "headline": "SPCX 收漲 1.5%",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "收盤，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱收 144.95 美元、+1.51%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "大盤下跌仍小漲。",
+      "sources": [
+       {
+        "title": "Vista Global 收盤摘要",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "加拿大 11 月 CPI：年增 2.4%（前 3.1%）、月減 0.6%（預期 -0.4%）",
+   "detail": "主因汽油價格；中位數 CPI 2.0%、截尾均值 1.7%，皆低於預期，可能減輕進一步升息的擔憂（Motley Fool）。公布日確為今日，更正了 iux24 的 12/16 說法。"
+  },
+  {
+   "text": "10 年期美債殖利率 4.86%（前 4.88%）；VIX 24.50",
+   "detail": "2 年期 4.72%。"
+  },
+  {
+   "text": "Brent 84.78 美元（持平）；1 月 WTI 77.41 美元（+0.27%）",
+   "detail": "油價自四個月低點小幅回穩。"
+  },
+  {
+   "text": "黃金約 3,682.50 美元（-1.63%）",
+   "detail": "白銀、銅同步下跌，拖累 TSX 材料股。"
+  },
+  {
+   "text": "比特幣約 46,300–46,400 美元，約 -3%",
+   "detail": "兩來源略有差異。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "明日 12/15 盤前 08:23 與盤後 16:53；Anthropic 鎖定期明日到期",
+ "sources": [
+  {
+   "title": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+  },
+  {
+   "title": "Vista Global",
+   "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+  },
+  {
+   "title": "Motley Fool Canada",
+   "url": "https://www.fool.ca/2026/12/14/tsx-today-mining-stocks-drag-canadian-stocks-lower-despite-cooling-inflation/"
+  },
+  {
+   "title": "Ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-composite-falls-0-68-prozent-as-materials-weigh-on-stocks/70672027"
+  }
+ ]
+}
