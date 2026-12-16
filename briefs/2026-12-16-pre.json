@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-16-pre",
+ "edition": "pre",
+ "date": "2026-12-16",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "約 +0.9%～+1.1%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "約 +0.5%～+0.7%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "約 +0.1%～+0.3%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "約 +0.3%（較早）"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "科技股賣壓暫歇、美股期指反彈；美國 11 月零售銷售 8:30 公布；Micron 週四財報",
+  "headline_en": "Futures rebound as tech selling pauses; US retail sales at 8:30 ET; Micron reports Thursday",
+  "body": "昨日道瓊跌 786 點、轉為今年下跌。今晨期指回升（Nasdaq 100 約 +0.9%～+1.1%、S&P 500 約 +0.5%～+0.7%、道瓊約 +0.1%～+0.3%，各來源略有不同）。輝達盤前約 +1.2%～+1.5%，來源稱川普公開支持 CEO 黃仁勳；Micron 約 +3.5%、AMD 約 +2.8%。美元指數 +0.58% 至 106.33，黃金約 -1.4%、比特幣約 -3% 至 44,000 美元。加拿大統計局今日 8:30 公布第三季人口估計等數據。昨日 TSX 收 34,220.90（-0.50%）。"
+ },
+ "points": [
+  {
+   "zh": "美國 11 月零售銷售今日 8:30 ET 公布；Micron 週四盤後財報；加拿大 10 月零售週五公布。",
+   "en": "US retail sales at 8:30 ET today; Micron reports Thursday; Canada's October retail trade on Friday."
+  },
+  {
+   "zh": "油價自四個月低點反彈（WTI 約 76.6–77.2 美元）；黃金受強勢美元拖累。",
+   "en": "Oil rebounds from four-month lows; gold slips on a firmer dollar."
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "EDR",
+     "name": "Endeavour Silver",
+     "note": "同意被 First Majestic 以全股票方式收購（約 26 億美元），盤前約 +19.4%",
+     "verdict": "",
+     "change": "約 +19.4%（盤前）",
+     "detail": {
+      "headline": "Endeavour Silver 獲收購，盤前大漲",
+      "name_en": "Endeavour Silver Corp.",
+      "exchange": "TSX／NYSE",
+      "change_note": "盤前，單一來源",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱 First Majestic 將以全股票方式收購 Endeavour Silver，交易價值約 26 億美元；收購方 First Majestic 盤前約 -5.2%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；交易條件細節未取得",
+      "plain": "銀礦公司被併購，被收購方股價大漲、收購方下跌。",
+      "sources": [
+       {
+        "title": "MLQ（6:12 ET）",
+        "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "昨日收 256.11 加元（-0.51%）",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "昨日大型銀行約 -0.5%～-1%；今日無個別消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": [
+       {
+        "title": "Canada News Media（TSX 前瞻）",
+        "url": "https://canadanewsmedia.ca/tsx-today-what-to-watch-on-wednesday-dec-16"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "昨日收 119.22（-3.56%），盤前約 +1.2%～+1.5%",
+     "verdict": "",
+     "change": "約 +1.2%～+1.5%（盤前）",
+     "detail": {
+      "headline": "輝達盤前反彈，川普公開支持黃仁勳",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前，兩來源略有差異",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱川普公開支持 CEO 黃仁勳；股價較 10 月高點已跌逾 50%，仍面臨出口管制與調查的疑慮。註：昨日盤後報告曾寫收 119.13（-3.63%），今日來源為 119.22（-3.56%），以後者為準。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；盤前價可能變動",
+      "plain": "連跌後小幅反彈，利空還沒完全消除。",
+      "sources": [
+       {
+        "title": "TipRanks（5:30 ET）",
+        "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+       },
+       {
+        "title": "MLQ（6:12 ET）",
+        "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "盤前約 +3.5%；週四盤後公布財報",
+     "verdict": "",
+     "change": "約 +3.5%（盤前）",
+     "detail": {
+      "headline": "Micron 財報前反彈",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "隨晶片股反彈；將於週四盤後公布季度財報；本期未取得預估。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得預估",
+      "plain": "週四有財報，晶片股風向球。",
+      "sources": [
+       {
+        "title": "MLQ（6:12 ET）",
+        "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "note": "盤前約 +2.8%",
+     "verdict": "",
+     "change": "約 +2.8%（盤前）",
+     "detail": {
+      "headline": "AMD 盤前反彈",
+      "name_en": "Advanced Micro Devices",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "隨晶片股回升；本期無公司自身消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "晶片股今天先反彈。",
+      "sources": [
+       {
+        "title": "MLQ（6:12 ET）",
+        "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "昨日報價 149.25 美元（+1.57%）；今日盤前未取得",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得盤前表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "昨日報價 149.25 美元、+1.57%（是否為收盤未確認）；今日未取得新消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "沒有新消息。",
+      "sources": []
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "美國 11 月零售銷售今日 8:30 ET 公布",
+   "detail": "市場想從中判斷消費與聯準會升息路徑；共識未取得。"
+  },
+  {
+   "text": "WTI 約 76.6–77.2 美元、Brent 約 83.9–84.6 美元",
+   "detail": "自四個月低點反彈：API 顯示美國原油庫存減少 143 萬桶；IEA 將 2027 年供給過剩預期自 380 萬降至 250 萬桶／日；OPEC 資料顯示沙特 11 月減產逾 10%。"
+  },
+  {
+   "text": "黃金現貨約 3,655 美元（-1.4%）；美元指數 106.33（+0.58%）",
+   "detail": "2 年期美債殖利率 4.68%。"
+  },
+  {
+   "text": "比特幣約 43,988 美元（-3%）",
+   "detail": "自昨日跌破 45,000 美元後續跌（MLQ，單一來源）。"
+  },
+  {
+   "text": "加拿大：今日 8:30 公布第三季人口估計、10 月就業保險；週四工業產品價格；週五 10 月零售銷售",
+   "detail": "加拿大央行 12/9 升息至 2.75%；下次決議 2027/1/27。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/16 盤後 16:53；明日 12/17 盤前 08:23（Micron 盤後財報）",
+ "sources": [
+  {
+   "title": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+  },
+  {
+   "title": "MLQ",
+   "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+  },
+  {
+   "title": "Canada News Media",
+   "url": "https://canadanewsmedia.ca/tsx-today-what-to-watch-on-wednesday-dec-16"
+  }
+ ]
+}
