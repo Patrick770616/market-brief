@@ -1,0 +1,291 @@
+{
+ "id": "2026-12-17-pre",
+ "edition": "pre",
+ "date": "2026-12-17",
+ "time": "08:23",
+ "updated": "08:23 多倫多",
+ "indices": [
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "約 +1.6%～+1.9%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "約 +1.0%～+1.3%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "約 +0.4%～+0.6%"
+  },
+  {
+   "name": "TSX 期指",
+   "change": "約 +0.55%"
+  }
+ ],
+ "lead": {
+  "tag": "盤前",
+  "headline": "晶片股延續漲勢、美股期指走高；Micron 盤後財報、Lutnick 出席參議院聽證",
+  "headline_en": "Chip rally extends and US futures climb; Micron reports after the close and Lutnick faces the Senate Banking Committee",
+  "body": "美股期指進一步走高（早盤 S&P 500 約 +1.0%～+1.3%、Nasdaq 100 約 +1.6%～+1.9%、道瓊約 +0.4%～+0.6%，各來源時間點不同）；TSX 期指約 +0.55%。輝達盤前約 +5%、AMD 約 +4.1%、Micron 約 +3.2%～+3.6%，Micron 今日盤後公布財報（預期 EPS 38.30 美元、營收 620.7 億美元）。Lennar 因 2027 年交屋預測下調並未達預期盤前約 -7.6%～-8%。商務部長 Lutnick 今日出席參議院銀行委員會，討論輝達晶片流入中國。昨日 TSX 收 34,241.10（+0.06%）。"
+ },
+ "points": [
+  {
+   "zh": "Micron 今日盤後財報，預期營收 620.7 億美元、EPS 38.30 美元（單一來源）。",
+   "en": "Micron reports after the close; consensus revenue $62.07B, EPS $38.30 (single source)."
+  },
+  {
+   "zh": "美國 11 月新屋開工與初領失業金今日公布；Lutnick 出席參議院銀行委員會。",
+   "en": "US housing starts and jobless claims today; Lutnick testifies before the Senate Banking Committee."
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "今日盤後財報；盤前約 +3.2%～+3.6%",
+     "verdict": "",
+     "change": "約 +3.2%～+3.6%（盤前）",
+     "detail": {
+      "headline": "Micron 財報前再漲",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "預期約 620.7 億美元",
+      "eps": "預期約 38.30 美元",
+      "summary": "預期（尚非結果）：2027 財年第一季 EPS 約 38.30 美元、營收約 620.7 億美元。昨日已漲 7.9%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "預期為單一來源；財報結果尚未出",
+      "plain": "今天收盤後公布財報，市場很關注。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（WTBX，4:50 ET）",
+        "url": "https://wtbx.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+       },
+       {
+        "title": "Benzinga",
+        "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA",
+     "note": "盤前約 +5%；Lutnick 聽證涉及輝達晶片流入中國",
+     "verdict": "",
+     "change": "約 +5%（盤前）",
+     "detail": {
+      "headline": "輝達續漲，Lutnick 聽證在即",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "費半昨日 +5.99%；Lutnick 今日出席參議院銀行委員會，議題為輝達晶片流入中國，來源稱其職位據報有風險（單一來源）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；聽證結果可能影響股價",
+      "plain": "連兩天上漲，但今天有政治風險。",
+      "sources": [
+       {
+        "title": "Reuters 轉載（WTBX，4:50 ET）",
+        "url": "https://wtbx.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+       },
+       {
+        "title": "PreMarket Daily（5:00 ET）",
+        "url": "https://premarketdaily.com/2026/12/17/lutnick-hearing-and-micron-earnings-put-chips-sector-on-trial/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "LEN",
+     "name": "Lennar",
+     "note": "第四季營收與獲利未達預期、下調 2027 年交屋預測，盤前約 -7.6%～-8%",
+     "verdict": "miss",
+     "change": "約 -7.6%～-8%（盤前）",
+     "detail": {
+      "headline": "Lennar 財報不如預期，盤前大跌",
+      "name_en": "Lennar Corporation",
+      "exchange": "NYSE",
+      "change_note": "盤前",
+      "revenue": "76.5 億美元",
+      "eps": "調整後 0.79 美元",
+      "summary": "調整後第四季 EPS 0.79 美元、營收 76.5 億美元，皆未達預期；並預測 2027 年交屋量下降。本期未取得預估數字與下降幅度。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "預估與下調幅度未取得；單一來源",
+      "plain": "房屋建商賺得比預期少，明年交屋也變少。",
+      "sources": [
+       {
+        "title": "Benzinga",
+        "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus"
+       },
+       {
+        "title": "Reuters 轉載（WTBX，4:50 ET）",
+        "url": "https://wtbx.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "JBL",
+     "name": "Jabil",
+     "note": "第一財季優於預期並上調 2027 財年展望，盤前約 +1.7%",
+     "verdict": "beat",
+     "change": "約 +1.7%（盤前）",
+     "detail": {
+      "headline": "Jabil 財報優於預期",
+      "name_en": "Jabil Inc.",
+      "exchange": "NYSE",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "來源稱第一財季結果優於預期，並上調 2027 財年展望；本期未取得具體數字。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "未取得營收與 EPS；單一來源",
+      "plain": "成績比預期好，還調高全年展望。",
+      "sources": [
+       {
+        "title": "Benzinga",
+        "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "XOM",
+     "name": "Exxon Mobil",
+     "note": "核准巴布亞新幾內亞 LNG 專案，盤前約 +0.8%",
+     "verdict": "",
+     "change": "約 +0.8%（盤前）",
+     "detail": {
+      "headline": "Exxon 核准 Papua LNG 專案",
+      "name_en": "Exxon Mobil Corporation",
+      "exchange": "NYSE",
+      "change_note": "盤前",
+      "revenue": "",
+      "eps": "",
+      "summary": "專案年產能約 600 萬噸，目標 2031 年投產；伊拉克亦與 Exxon、Chevron 簽署初步油田協議。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源",
+      "plain": "公司批准大型天然氣專案。",
+      "sources": [
+       {
+        "title": "Benzinga",
+        "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "自選",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "Royal Bank of Canada",
+     "note": "本期無個別新聞",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得 RY 新消息",
+      "name_en": "Royal Bank of Canada",
+      "exchange": "TSX",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "昨日為 TSX 主要貢獻者之一（約 +10.5 點，指數點數）；今日無個別消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有特別消息。",
+      "sources": [
+       {
+        "title": "Ad-hoc-news（TSX 前日收盤與期指）",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-closed-wednesday-up-0-06-prozent-as-commodities-rebound/70682386"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "本期未取得盤前表現",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "本期未取得盤前表現",
+      "name_en": "SPCX",
+      "exchange": "",
+      "change_note": "",
+      "revenue": "",
+      "eps": "",
+      "summary": "本期未取得 SPCX 新消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "",
+      "plain": "沒有新消息。",
+      "sources": []
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "10 年期美債殖利率約 4.93%；30 年期 5.30%；VIX 昨收 23.77",
+   "detail": "PreMarket Daily（單一來源）。CME FedWatch 顯示 1 月再升息 25 基點機率約 80%。"
+  },
+  {
+   "text": "WTI 約 79.50 美元（昨 +2%）；Brent 盤前約 +1.6%",
+   "detail": "Brent 受中東供給疑慮支撐（Ad-hoc-news）。"
+  },
+  {
+   "text": "黃金期貨約 3,639 美元；現貨盤前約 +0.5%，白銀 +1.9%，銅 +2.8%",
+   "detail": "金屬自昨日回落後反彈。"
+  },
+  {
+   "text": "今日數據：美國 11 月新屋開工、初領失業金；Goolsbee 講話",
+   "detail": "Nike 今日盤後財報（預期 EPS 0.38 美元、營收 110.9 億美元，單一來源）。"
+  },
+  {
+   "text": "本週：加拿大 10 月零售銷售週五公布",
+   "detail": "假期週交易清淡。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "今日 12/17 盤後 16:53（Micron、Nike 盤後財報）；明日 12/18 盤前 08:23",
+ "sources": [
+  {
+   "title": "Reuters／WTBX",
+   "url": "https://wtbx.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+  },
+  {
+   "title": "PreMarket Daily",
+   "url": "https://premarketdaily.com/2026/12/17/lutnick-hearing-and-micron-earnings-put-chips-sector-on-trial/"
+  },
+  {
+   "title": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus"
+  },
+  {
+   "title": "Ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-closed-wednesday-up-0-06-prozent-as-commodities-rebound/70682386"
+  }
+ ]
+}
