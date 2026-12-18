@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-18-pre",
+ "edition": "盤前快訊",
+ "date": "12/18（五）",
+ "time": "多倫多 08:23",
+ "updated": "12/18 08:40",
+ "indices": [
+  {
+   "name": "TSX 期指",
+   "change": "-0.03%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.39%"
+  },
+  {
+   "name": "美元/加幣",
+   "change": "1.4420"
+  },
+  {
+   "name": "WTI 原油",
+   "change": "-0.62%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "Micron 財報後盤前跌近 6%，期指走低",
+  "headline_en": "Micron slips ~6% premarket despite beat; futures dip on triple-witching Friday",
+  "body": "前一日費半暴漲 8.65% 後，晶片股盤前回吐：Micron 盤前約 -5.3%～-5.9%，儘管財報優於預期；Nike 營收與 EPS 低於預期，盤前約 -3.3%。S&P 500 期指約 -0.39%（6:25 ET，各來源 -0.1%～-0.4% 不一），今天是季度選擇權到期的「四巫日」，成交與波動可能放大。"
+ },
+ "points": [
+  {
+   "zh": "Micron 財報佳但盤前跌約 6%",
+   "en": "Micron beats but falls ~6% premarket"
+  },
+  {
+   "zh": "Nike 營收、EPS 雙低於預期",
+   "en": "Nike misses on revenue and EPS; China -29%"
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "BB",
+     "name": "黑莓 BlackBerry",
+     "note": "營收年增 15%，上調全年營收財測",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "BlackBerry 營收年增 15%，QNX 增 35%",
+      "name_en": "BlackBerry Limited",
+      "exchange": "TSX／NYSE",
+      "change_note": "12/17 公布；本期未取得股價反應",
+      "revenue": "1.637 億美元（+15%）",
+      "eps": "調整後 0.09 美元（GAAP 0.03）",
+      "summary": "第三財季營收 1.637 億美元，年增 15%；QNX 營收 9,270 萬美元（+35%），保密通訊 6,070 萬美元（-9%），授權 1,030 萬美元。營運現金流 5,310 萬美元。\n第四財季（至 2027/2/28）營收指引 1.55 億～1.63 億美元、調整後 EPS 0.05～0.06 美元。",
+      "guidance": "本財年營收 6.35 億～6.43 億美元、調整後 EPS 0.25～0.26 美元、營運現金流 1.02 億～1.12 億美元",
+      "dividend": "",
+      "management": "CEO Giamatteo 稱第三季表現強勁。",
+      "risks": "保密通訊業務下滑；市場預期值未取得，故不評 beat／miss；「高於預期」為 iux24 對財測的描述。",
+      "plain": "黑莓靠汽車軟體 QNX 帶動成長，全年營收預測上調。幣別為美元。",
+      "sources": [
+       {
+        "title": "BlackBerry 8-K（SEC）",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001070235/000107023526000164/q3fy27ex-991.htm"
+       },
+       {
+        "title": "iux24 TSX 期指",
+        "url": "https://www.iux24.com/news/tsx-futures-fall-as-declining-commodity-prices-weigh-on-canadian-equities-20261218/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "財報優於預期，但盤前下跌約 5%～6%",
+     "verdict": "beat",
+     "change": "盤前約 -5.3%～-5.9%",
+     "detail": {
+      "headline": "Micron 財報優於預期，盤前反跌約 6%",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前；前一日收 859.81，盤前指示約 808.89（Company Chronicle），Reuters 稱 -5.3%",
+      "revenue": "636.1 億美元（+366%，預期 621.6 億）",
+      "eps": "調整後 39.93 美元（預期 38.44）",
+      "summary": "第一財季營收 636.1 億美元，年增 366%，高於預期的 621.6 億美元；調整後 EPS 39.93 美元，預期 38.44 美元；調整後毛利率 87.0%。\n次季指引營收約 680 億美元（±15 億）、EPS 43.50 美元（±1.00）。股價前一日常規盤已大漲 7.24%，財報後盤前回吐。Reuters 轉述公司提到美國出口管制、中國消費需求轉弱與資料中心監管為逆風（單一來源）。",
+      "guidance": "次季營收約 680 億美元、EPS 43.50 美元",
+      "dividend": "",
+      "management": "",
+      "risks": "出口管制、中國需求轉弱（單一來源）；盤前跌幅各來源不同（5.3%～5.9%），數字為盤前非收盤。",
+      "plain": "財報數字很好，但股價前一天已大漲，財報公布後反而先賣出。",
+      "sources": [
+       {
+        "title": "StockAnalysis（Micron 財報）",
+        "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+       },
+       {
+        "title": "The Company Chronicle 盤前",
+        "url": "https://thecompanychronicle.com/story/before-the-bell-december-18-2026"
+       },
+       {
+        "title": "KELO／Reuters 盤前",
+        "url": "https://kelo.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NKE",
+     "name": "Nike",
+     "note": "營收與 EPS 均低於預期，中國區年減 29%",
+     "verdict": "miss",
+     "change": "盤前約 -3.3%",
+     "detail": {
+      "headline": "Nike 營收年減 11%，大中華區重挫 29%",
+      "name_en": "Nike, Inc.",
+      "exchange": "NYSE",
+      "change_note": "盤前約 -3.3%（Reuters）；盤後曾跌 2.2% 至 33.27（前收 34.01）",
+      "revenue": "110.2 億美元（-11%，預期 111.0 億）",
+      "eps": "稀釋 0.37 美元（-30%，預期 0.39，預期為調整後口徑）",
+      "summary": "第二財季營收 110.2 億美元，年減 11%（去年同期 124.3 億），低於預期；營業利益減 18% 至 8.2 億美元，淨利減 31% 至 5.43 億美元。稅率升至 31.5%（去年 20.7%），主因中國遞延稅項資產的估值準備。\n毛利率 40.8%（+0.2 個百分點）。大中華區營收減 29% 至 10.1 億美元，對該地區零售商銷售減 39%。",
+      "guidance": "全年財測維持：營收高個位數下滑、調整後營業利益率約 6%、調整後 EPS 1.15～1.35 美元（分析師預期 1.29）",
+      "dividend": "",
+      "management": "CEO Elliott Hill 稱進展需要時間才會反映在整體業績。",
+      "risks": "中國需求與稅務費用；預期值為單一來源（StockAnalysis 引 S&P Global）。",
+      "plain": "銷售和獲利都比預期差，中國區特別弱；公司維持全年預測，股價盤前小跌。",
+      "sources": [
+       {
+        "title": "StockAnalysis（Nike 財報）",
+        "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+       },
+       {
+        "title": "KELO／Reuters 盤前",
+        "url": "https://kelo.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ACN",
+     "name": "Accenture",
+     "note": "財報優於預期，但全年 EPS 財測下調（匯率）",
+     "verdict": "beat",
+     "change": "",
+     "detail": {
+      "headline": "Accenture 財報優於預期，新訂單 215 億美元",
+      "name_en": "Accenture plc",
+      "exchange": "NYSE",
+      "change_note": "12/17 盤前公布；本期未取得股價反應",
+      "revenue": "194.4 億美元（+4%，預期 193.3 億）",
+      "eps": "GAAP 稀釋 4.06 美元（預期 3.95）",
+      "summary": "第一財季營收 194.4 億美元，年增 4%（當地貨幣 +5%）；新訂單 215 億美元，32 筆合約金額逾 1 億美元。\n第二財季營收指引 178.5 億～185.0 億美元。全年 EPS 預測下調至 14.11～14.53 美元，低於預期的 14.62，原因是匯率逆風；固定匯率展望維持。",
+      "guidance": "次季營收 178.5 億～185.0 億美元；全年 EPS 14.11～14.53 美元",
+      "dividend": "季股息調升 5% 至 1.71 美元；本財年預計回饋股東至少 95 億美元",
+      "management": "",
+      "risks": "匯率逆風使 EPS 財測低於預期；單一來源（GuruFocus）。",
+      "plain": "業績比預期好，但因匯率影響把全年每股盈餘預測調低。",
+      "sources": [
+       {
+        "title": "GuruFocus（Accenture Q1 FY27）",
+        "url": "https://www.gurufocus.com/news/9261437/accenture-acn-q1-fiscal-2027-earnings-beat-estimates-bookings-reach-215b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "本期未取得新消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SPCX",
+     "note": "本期未取得新消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "美債 10 年期約 4.99%，英國央行維持 4%、日本央行升息至 1.5%",
+   "detail": "10 年期殖利率約 4.99%（較前一日 4.90% 上升約 9 個基點），2 年期 4.81%。英國央行以 5 比 4 票維持利率 4%；日本央行升息至 1.5%。美國今天沒有重要經濟數據，下一個是 12/23 的第三季 GDP 終值。"
+  },
+  {
+   "text": "油價受中東航運攻擊支撐，黃金下挫",
+   "detail": "WTI 約 80.12 美元（-0.62%）、Brent 約 87.07 美元；本週 Brent 約累計漲 5%。金價期貨約 3,668.30 美元（-1.5%）。加拿大 11 月 CPI 已公布：整體 2.4%（預期 2.6%），Deutsche Bank 稱明顯偏低，推升對加拿大央行續升息的重新評估。"
+  }
+ ],
+ "next_label": "今日財報",
+ "next": "未查到今晚重要財報；盤後快訊 16:53 發布",
+ "sources": [
+  {
+   "title": "The Company Chronicle 盤前",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-18-2026"
+  },
+  {
+   "title": "KELO／Reuters 盤前",
+   "url": "https://kelo.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+  },
+  {
+   "title": "iux24 TSX 期指",
+   "url": "https://www.iux24.com/news/tsx-futures-fall-as-declining-commodity-prices-weigh-on-canadian-equities-20261218/"
+  },
+  {
+   "title": "FXStreet 加幣",
+   "url": "https://www.fxstreet.com/news/canadian-dollar-finds-support-as-oil-prices-rise-on-middle-east-shipping-attacks-202612180148"
+  }
+ ]
+}
