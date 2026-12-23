@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-23-post",
+ "edition": "盤後快訊",
+ "date": "12/23（三）",
+ "time": "多倫多 16:53",
+ "updated": "12/23 17:30",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "+0.92%"
+  },
+  {
+   "name": "道瓊",
+   "change": "+0.65%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "+0.82%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "+1.14%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "科技股反彈，美股、TSX 同漲；PCE 高於預期",
+  "headline_en": "Tech rebounds lift stocks; PCE hotter than expected; TSX +0.92%",
+  "body": "S&P 500 收 7,378.44（+0.82%）、Nasdaq 25,028.96（+1.14%）、道瓊 50,106.46（+0.65%）；VIX 降至 15.77。TSX 收 35,274.84（+0.92%）。輝達反彈 4.4%、Anthropic +10.9%。11 月 PCE 年增 3.8%（預期 3.7%），核心 PCE 3.4%（預期 3.3%，為 2023 年 11 月以來最高）；第三季 GDP 終值 4.3%，與前次相同。"
+ },
+ "points": [
+  {
+   "zh": "科技股反彈，TSX 收 35,274.84（+0.92%）",
+   "en": "S&P 500 +0.82%; TSX +0.92% to 35,274.84"
+  },
+  {
+   "zh": "PCE 高於預期，核心年增 3.4%",
+   "en": "Core PCE 3.4%, above the 3.3% consensus"
+  }
+ ],
+ "sections": [
+  {
+   "title": "加拿大",
+   "items": [
+    {
+     "ticker": "SEA",
+     "name": "Seabridge Gold",
+     "note": "KSM 專案通過監管關卡，盤中約 +11%",
+     "verdict": "",
+     "change": "盤中約 +11%（34.24）",
+     "detail": {
+      "headline": "Seabridge Gold 盤中大漲，KSM 專案通過監管關卡",
+      "name_en": "Seabridge Gold Inc.",
+      "exchange": "TSX／NYSE",
+      "change_note": "10:25 ET 約 +11% 至 C$34.24（非收盤價）",
+      "revenue": "",
+      "eps": "",
+      "summary": "Fool.ca 報導，Seabridge 因 KSM 專案通過一項監管關卡，早盤上漲約 11% 至 34.24 加元。同一篇列出：Energy Fuels（TSX: EFR）+6.9%、Brookfield Infrastructure（TSX: BIP）+3.9%。收盤價與監管細節本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；為早盤數字，非收盤價。",
+      "plain": "金礦開發公司的專案取得監管進展，股價早盤大漲。",
+      "sources": [
+       {
+        "title": "Fool.ca 盤中",
+        "url": "https://www.fool.ca/2026/12/23/tsx-today-is-a-santa-claus-rally-finally-taking-shape-in-canada/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "輝達",
+     "note": "反彈 4.4%，市場權衡出口限制與總統是否簽署",
+     "verdict": "",
+     "change": "+4.4%（140.81）",
+     "detail": {
+      "headline": "輝達收漲 4.4%，收 140.81",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 140.81（+5.88，+4.36%）",
+      "revenue": "",
+      "eps": "",
+      "summary": "輝達收 140.81 美元，上漲 4.36%，隨 AI 類股反彈；Yahoo 稱投資人在權衡新的晶片出口限制與川普簽署法案的可能性。S&P Global 昨日傳出的評等調降（AA-，展望負面）本期未再取得更新。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "原因為單一來源綜述。",
+      "plain": "前一天大跌後反彈，市場仍在觀察出口管制法案是否簽署。",
+      "sources": [
+       {
+        "title": "Yahoo Finance 美股收盤",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic",
+     "note": "連兩日重挫後反彈，收漲 10.9%，為 Nasdaq-100 當日最佳",
+     "verdict": "",
+     "change": "+10.9%（152.91）",
+     "detail": {
+      "headline": "Anthropic 收漲 10.9%，反彈兩日 11% 跌幅",
+      "name_en": "Anthropic",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 152.91（+15.06，+10.92%）",
+      "revenue": "",
+      "eps": "",
+      "summary": "Anthropic 收 152.91 美元，上漲 10.9%，為 Nasdaq-100 當日表現最佳，反彈前兩日累計約 11% 的跌幅。來源提到前面六日上漲，且 IPO 鎖定期屆滿帶來股票供給；文內漲幅描述不一（「逾 9%」「近 11%」），以收盤價 152.91 計算為 +10.92%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；漲跌原因為來源背景說明，本期未能逐項查證。",
+      "plain": "連兩天大跌後股價強力反彈，收盤漲約 11%。",
+      "sources": [
+       {
+        "title": "Yahoo Finance 美股收盤",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "今日未取得新消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "星艦助推器與太空船同次飛行回收，盤中最高 +6%",
+     "verdict": "",
+     "change": "盤中最高約 +6%",
+     "detail": {
+      "headline": "SpaceX（SPCX）因星艦回收成功盤中大漲",
+      "name_en": "SpaceX",
+      "exchange": "NASDAQ（來源標示為 SPCX）",
+      "change_note": "盤中最高約 +6%（收盤未取得）",
+      "revenue": "",
+      "eps": "",
+      "summary": "據 Yahoo Finance，SpaceX（SPCX）在星艦助推器與太空船於單次飛行中均成功回收後，盤中最高上漲約 6%，分析師調高目標價。收盤漲幅與目標價數字本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；盤中數字非收盤。",
+      "plain": "火箭回收成功帶動股價大漲，分析師調高目標價。",
+      "sources": [
+       {
+        "title": "Yahoo Finance 美股收盤",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "11 月 PCE 高於預期；第三季 GDP 終值 4.3%",
+   "detail": "整體 PCE 年增 3.8%（預期 3.7%）、月增 0.1%（預期持平）；核心 PCE 年增 3.4%（預期 3.3%，部分預測為 3.4%）、月增 0.2%（符預期），為 2023 年 11 月以來最高。第三季 GDP 年化 4.3%，與前次估計相同（MarketChameleon 另稱核心 PCE 物價指數修正為 2.6%）。10 年期殖利率 5.03%。加拿大 10 月 GDP +0.2%，符合預期；Fool.ca 引述加拿大統計局預估 11 月可能萎縮 0.1%（單一來源，早盤資料）。"
+  },
+  {
+   "text": "油價下挫逾 3%，黃金上揚，加幣小幅走強",
+   "detail": "2 月 WTI 約 81.3～81.4 美元（-3.5% 左右，非官方結算價）；2 月黃金約 3,619～3,636 美元（+0.3%～+0.8%，兩來源略有差異）。加幣 69.62 美分（週二 69.70）。比特幣約 46,973 美元（-2.1%，非收盤價）。週四美股提早於 1pm ET 收盤，週五休市。"
+  }
+ ],
+ "next_label": "明日重點",
+ "next": "週四 12/24 美股 1pm ET 提早收盤；今天未查到明日重要財報",
+ "sources": [
+  {
+   "title": "Yahoo Finance 美股收盤",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "title": "Business Upturn（TSX 收盤）",
+   "url": "https://businessupturn.com/usa/money/canada-markets/tsx-composite-rises-on-wednesday-ahead-of-holiday-weekend/"
+  },
+  {
+   "title": "BNN Bloomberg／加通社 TSX",
+   "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/23/sptsx-composite-index-up-more-than-300-points-us-markets-also-rise/"
+  },
+  {
+   "title": "Fool.ca 盤中",
+   "url": "https://www.fool.ca/2026/12/23/tsx-today-is-a-santa-claus-rally-finally-taking-shape-in-canada/"
+  },
+  {
+   "title": "MarketChameleon：Q3 GDP 第三次估計",
+   "url": "https://marketchameleon.com/articles/b/2026/12/23/gdp-q3-2026-third-estimate"
+  }
+ ]
+}
