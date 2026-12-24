@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-24-pre",
+ "edition": "盤前快訊",
+ "date": "12/24（四）",
+ "time": "多倫多 08:23",
+ "updated": "12/24 08:45",
+ "indices": [
+  {
+   "name": "TSX 期指",
+   "change": "+0.2%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "+0.24%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "+0.21%"
+  },
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "+0.30%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "美中延長貿易休戰六個月，期指小漲；平安夜 1pm 提早收盤",
+  "headline_en": "US-China extend trade truce six months; futures edge up before 1 p.m. Christmas Eve close",
+  "body": "美國與中國延長貿易休戰六個月至 2027 年 7 月 10 日（原訂 1 月 10 日到期），中國商務部已確認，實施細節「適時公布」。美股期指小漲約 0.2%～0.3%（約 6:25 ET，各來源略有差異），TSX 期指約 +0.2%，貴金屬約 +1%。今天美股、TSX 皆於 1pm ET 提早收盤，週五休市；今天沒有查到重要財報。"
+ },
+ "points": [
+  {
+   "zh": "美中貿易休戰延長六個月至 2027/7/10",
+   "en": "US-China trade truce extended to July 10, 2027"
+  },
+  {
+   "zh": "今天 1pm ET 提早收盤，週五休市",
+   "en": "Early 1 p.m. close today; markets shut Friday"
+  }
+ ],
+ "sections": [
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "近一日無重大消息（本期未取得盤前資料）",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "週三約 +3%（單一來源），今日未取得盤前消息",
+     "verdict": "",
+     "change": "",
+     "detail": {
+      "headline": "SpaceX（SPCX）週三約 +3%",
+      "name_en": "SpaceX",
+      "exchange": "NASDAQ（來源標示為 SPCX）",
+      "change_note": "Investing.com 列示 154.91（+3.03%），時點不明",
+      "revenue": "",
+      "eps": "",
+      "summary": "Investing.com 的漲幅榜列示 SPCX 154.91 美元、+3.03%，擷取時點不明（可能為週三收盤）。昨日盤中曾因星艦回收成功最高漲約 6%。本期未取得今日盤前消息。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源，時點不明。",
+      "plain": "SpaceX 股價昨天上漲，今天盤前沒有新消息。",
+      "sources": [
+       {
+        "title": "Investing.com 失業金預覽",
+        "url": "https://ca.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5028032"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "美中休戰延長；AI 晶片出口案仍待總統簽署",
+   "detail": "中國商務部確認六個月延長，美方稱休戰現已延至 2027 年 7 月 10 日。晶片出口管制法案尚未簽署；來源指北京若法案成法，可能考慮更廣泛的稀土出口限制。今天美國經濟數據稀少：8:30 ET 初領失業金（前值 18.1 萬、續領前值 168.3 萬；預期值未取得）。"
+  },
+  {
+   "text": "油價小幅回落，黃金上漲，聯準會與加拿大央行升息預期",
+   "detail": "WTI 約 81.05～81.13 美元（約 -0.3%）、Brent 約 88.33 美元（-0.23%），因川普排除立即對伊朗軍事行動；黃金約 3,656～3,660 美元（+0.7%～+1.0%）。10 年期殖利率 5.03%。比特幣約 48,200～48,280 美元（+2.1%～+2.3%）。據 iux24（引述 LSEG，單一來源），交易員預期明年聯準會至少再升息兩碼，加拿大央行最快 4 月再升息（本月已升息 1 碼）。"
+  },
+  {
+   "text": "假期交易時間：TSX 與美股 1pm ET 收，週一 TSX 休市",
+   "detail": "今天 TSX、TSX Venture 於 1:00pm ET 提早收盤（Alpha 為 1:30pm），美股 1pm ET、債市 2pm ET 收盤。12/25 週五休市；加拿大 Boxing Day 順延至 12/28（週一），TSX 休市，美股週一照常交易。2027/1/1 休市。"
+  }
+ ],
+ "next_label": "今日財報",
+ "next": "未查到今天的重要財報；盤後快訊 16:53 發布（今日 1pm 已收盤）",
+ "sources": [
+  {
+   "title": "The Company Chronicle 盤前",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+  },
+  {
+   "title": "Yahoo Finance 盤前",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+  },
+  {
+   "title": "iux24 TSX 期指",
+   "url": "https://www.iux24.com/news/tsx-futures-rise-as-precious-and-base-metals-advance-ahead-of-christmas-eve-20261224/"
+  },
+  {
+   "title": "BrokerGuide：TSX 假期時程",
+   "url": "https://www.brokerguide.ca/blog/last-trading-days-2026-tsx-holidays-settlement"
+  },
+  {
+   "title": "Investing.com 失業金預覽",
+   "url": "https://ca.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5028032"
+  }
+ ]
+}
