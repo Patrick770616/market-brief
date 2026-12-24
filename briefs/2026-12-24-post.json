@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-24-post",
+ "edition": "盤後快訊",
+ "date": "12/24（四）",
+ "time": "多倫多 16:53",
+ "updated": "12/24 17:30",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "+0.53%"
+  },
+  {
+   "name": "道瓊",
+   "change": "+0.86%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "+0.71%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "+0.63%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "平安夜半天交易：美中休戰帶動美股、TSX 同漲",
+  "headline_en": "Stocks rise in Christmas Eve half-day as US-China truce lifts sentiment",
+  "body": "S&P 500 收 7,430.93（+0.71%，本週 +1.8%）、道瓊 50,539.15（+0.86%，本週 +1.9%）、Nasdaq 25,187.15（+0.63%，本週 +1.2%）；11 個類股全數上漲，VIX 降至 14.86。TSX 收 35,460.25（+0.53%）。美國與中國延長貿易休戰至 2027 年 7 月 10 日為主要推手；成交清淡。週五休市。"
+ },
+ "points": [
+  {
+   "zh": "平安夜半天交易，美股與 TSX 同漲",
+   "en": "S&P 500 +0.71%, Dow +0.86%, TSX +0.53%"
+  },
+  {
+   "zh": "美中休戰延長，美股 11 類股全數上漲",
+   "en": "All 11 S&P sectors higher on US-China truce"
+  }
+ ],
+ "sections": [
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "今日未取得新消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "今日未取得新消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "10 年期殖利率約 5.03%，房貸利率 7.21%",
+   "detail": "10 年期殖利率約 5.03%（尾盤報價，非官方日收益率）。Freddie Mac 30 年期固定房貸利率 7.21%（前週 7.15%）。美國今日經濟數據稀少，8:30 公布的初領失業金結果本期未取得。"
+  },
+  {
+   "text": "油價小跌，黃金上漲，比特幣走高",
+   "detail": "WTI 約 80.65 美元（約 -0.8%，非官方結算價）；黃金約 3,650 美元（約 +0.9%）；比特幣約 48,800 美元（+4% 以上，單一來源；另有標題稱接近 50,000，未能確認）。各報導的 Brent 價位不同，本期未採用。"
+  },
+  {
+   "text": "週五休市；下週一 TSX 休市、美股照常",
+   "detail": "12/25 美股與 TSX 休市。加拿大 Boxing Day 順延至 12/28（週一），TSX 休市，美股週一照常交易。2027/1/1 兩地休市。注意：有報導稱道瓊與 S&P 500 創歷史新高，但據 Company Chronicle，S&P 500 仍低於 10/6 高點約 5.0%，與該說法不符，本期不採用。"
+  }
+ ],
+ "next_label": "下次交易",
+ "next": "週一 12/28 美股開盤（TSX 休市）；今天未查到重要財報",
+ "sources": [
+  {
+   "title": "The Company Chronicle 收盤",
+   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+  },
+  {
+   "title": "The Private Banker 收盤",
+   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+  },
+  {
+   "title": "Business Upturn（TSX 收盤）",
+   "url": "https://businessupturn.com/usa/money/canada-markets/tsx-composite-rises-on-christmas-eve-trading-session/"
+  },
+  {
+   "title": "Ad-hoc-news（TSX 收盤）",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-composite-closes-0-53-prozent-higher-at-35-460-25/70700418"
+  },
+  {
+   "title": "BrokerGuide：TSX 假期時程",
+   "url": "https://www.brokerguide.ca/blog/last-trading-days-2026-tsx-holidays-settlement"
+  }
+ ]
+}
