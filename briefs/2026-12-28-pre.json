@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-28-pre",
+ "edition": "盤前快訊",
+ "date": "12/28（一）",
+ "time": "多倫多 08:23",
+ "updated": "12/28 08:45",
+ "indices": [
+  {
+   "name": "道瓊期指",
+   "change": "-0.39%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.55%"
+  },
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "-1.01%"
+  },
+  {
+   "name": "VIX",
+   "change": "17.25"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "晶片出口法案將成法律，期指走低；TSX 今天休市",
+  "headline_en": "Futures slip as chip export bill becomes law; Cuba strike weighs; TSX closed",
+  "body": "美股期指走低：道瓊期指 -0.39%、S&P 500 期指 -0.55%、Nasdaq 100 期指 -1.01%（6:41 ET，路透）。川普表示不簽署 AI 晶片出口管制法案、讓它自動成為法律，輝達盤前約 -2.6%、Micron -3.3%；另外川普稱美國攻擊古巴軍事目標，郵輪與航空股走低。加拿大今天因 Boxing Day 順延休市，TSX 沒有交易，本期以美股為主。"
+ },
+ "points": [
+  {
+   "zh": "晶片出口法案將成為法律，輝達約 -2.6%",
+   "en": "Nvidia -2.6% as chip export bill becomes law"
+  },
+  {
+   "zh": "TSX 今天休市（Boxing Day 順延）",
+   "en": "TSX closed today for Boxing Day (observed)"
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "NVDA",
+     "name": "輝達",
+     "note": "法案成為法律，盤前跌約 2.6%～2.7%",
+     "verdict": "",
+     "change": "盤前約 -2.6%～-2.7%",
+     "detail": {
+      "headline": "輝達盤前下跌，AI 晶片出口法案將成為法律",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "盤前約 -2.6%（Yahoo）至 -2.7%（路透）；另一報價頁顯示 +0.04%，時點不同",
+      "revenue": "",
+      "eps": "",
+      "summary": "川普週日（12/27）表示不簽署《出口管制現代化法案》，但讓它不經簽署自動成為法律；國會上週無異議通過。MarketCalls 稱法案 2027/1/1 生效（單一來源）。路透稱中國考慮以稀土出口限制報復，尚未確認任何決定。\n晶片股同步走低：Micron -3.3%、英特爾 -2.7%、AMD -2.6%、Broadcom -1%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前成交薄；各頁報價時點不同。",
+      "plain": "法案將成為法律，輝達等晶片股盤前下跌。",
+      "sources": [
+       {
+        "title": "Yahoo Finance／Reuters 期指",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+       },
+       {
+        "title": "Yahoo Finance 盤前個股",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+       },
+       {
+        "title": "MarketCalls 盤前報告",
+        "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-28-december-2026.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "盤前跌約 3.3%，出口限制擔憂",
+     "verdict": "",
+     "change": "盤前約 -3.3%",
+     "detail": {
+      "headline": "Micron 盤前下跌 3.3%",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前約 -3.3%（另一報價頁顯示 -1.78%）",
+      "revenue": "",
+      "eps": "",
+      "summary": "Micron 盤前下跌，來源歸因為美國晶片出口限制收緊。上週五收盤價本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前數字，各報價時點不同。",
+      "plain": "出口管制法案將生效，Micron 盤前下跌。",
+      "sources": [
+       {
+        "title": "Yahoo Finance／Reuters 期指",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+       },
+       {
+        "title": "Yahoo Finance 盤前個股",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "USAR",
+     "name": "USA Rare Earth",
+     "note": "中國稀土出口限制預期升溫，盤前約 +9%～10%",
+     "verdict": "",
+     "change": "盤前約 +9%～+10%",
+     "detail": {
+      "headline": "稀土股盤前大漲",
+      "name_en": "USA Rare Earth, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前 +9.1%（路透）至近 +10%（Yahoo）",
+      "revenue": "",
+      "eps": "",
+      "summary": "美中緊張重燃，市場預期中國可能祭出稀土出口限制。同類股：MP Materials +3.1%、Critical Metals +10.5%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "中國是否採取行動尚未確認。",
+      "plain": "預期中國可能限制稀土出口，相關股票盤前上漲。",
+      "sources": [
+       {
+        "title": "Yahoo Finance／Reuters 期指",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+       },
+       {
+        "title": "Yahoo Finance 盤前個股",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "CCL",
+     "name": "嘉年華郵輪",
+     "note": "古巴軍事行動引發加勒比海旅遊擔憂，郵輪與航空股盤前走低",
+     "verdict": "",
+     "change": "盤前約 -3.1%",
+     "detail": {
+      "headline": "郵輪、航空股盤前下跌",
+      "name_en": "Carnival Corporation",
+      "exchange": "NYSE",
+      "change_note": "盤前約 -3.1%",
+      "revenue": "",
+      "eps": "",
+      "summary": "川普表示美國攻擊了哈瓦那的軍事目標。Yahoo 歸因於加勒比海旅遊擔憂，郵輪與航空股同跌：皇家加勒比 -3.1%、挪威郵輪 -2.6%、美國航空 -2%、達美 -1.5%。事件的傷亡、時間與範圍細節未公布。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "事件細節未公布；僅為市場歸因。",
+      "plain": "美國對古巴採取軍事行動，旅遊相關股票盤前下跌。",
+      "sources": [
+       {
+        "title": "Yahoo Finance／Reuters 期指",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+       },
+       {
+        "title": "Yahoo Finance 盤前個股",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "note": "聖誕節遭資安事件，約 8,600 萬美元資金流失，盤前 -4.3%",
+     "verdict": "",
+     "change": "盤前約 -4.3%",
+     "detail": {
+      "headline": "Coinbase 資安事件，盤前下跌 4.3%",
+      "name_en": "Coinbase Global, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "盤前約 -4.3%（Yahoo）",
+      "revenue": "",
+      "eps": "",
+      "summary": "據 Yahoo，聖誕節當天發生資安事件，約 8,600 萬美元公司資金流失；Coinbase 稱客戶資產未受影響，漏洞已修補。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源；金額與細節未能查證。",
+      "plain": "加密貨幣交易所遭駭，公司資金受損，但稱客戶資產安全。",
+      "sources": [
+       {
+        "title": "Yahoo Finance 盤前個股",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "TSX 今日休市，無新消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "本期未取得盤前消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "今天數據：貿易逆差、庫存、達拉斯聯儲指數；本週重點為週三聯準會會議紀錄",
+   "detail": "今天 8:30 ET 11 月商品貿易（預期逆差 1,458 億美元，前值 1,497 億）、批發與零售庫存；10:30 達拉斯聯儲製造業指數（前值 6.8）。週二 9:00 FHFA 與 Case-Shiller 房價；週三 9:45 芝加哥 PMI，2:00pm ET 公布 12/8-9 會議紀錄（聯準會 12 月升息後的政策區間 4.00%～4.25%）；週四 12/31 初領失業金，並有月、季、年底選擇權到期；週五 1/1 休市。本週沒有重要財報。"
+  },
+  {
+   "text": "黃金走低，油價持平，殖利率 5.03%",
+   "detail": "黃金約 3,610～3,618 美元（-0.8%～-1.0%）；油價約 81.07 美元（+0.2%）、Brent 約 91.03 美元（+0.25%）；MarketCalls 稱胡塞武裝宣稱攻擊沙烏地目標、一艘油輪在 Jubail 附近遭擊中（單一來源）。10 年期殖利率約 5.03%，VIX 17.25（+16%）。比特幣約 48,213 美元（-3.1%）。亞洲股市：日經 -0.39%、韓國 Kospi -1.04%、恆生 -0.90%。"
+  }
+ ],
+ "next_label": "今日財報",
+ "next": "本週未查到重要財報；盤後快訊 16:53 發布（TSX 休市）",
+ "sources": [
+  {
+   "title": "Yahoo Finance／Reuters 期指",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  },
+  {
+   "title": "Yahoo Finance 盤前個股",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+  },
+  {
+   "title": "MarketCalls 盤前報告",
+   "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-28-december-2026.html"
+  },
+  {
+   "title": "PreMarket Daily 本週行事曆",
+   "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+  }
+ ]
+}
