@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-29-post",
+ "edition": "盤後快訊",
+ "date": "12/29（二）",
+ "time": "多倫多 16:53",
+ "updated": "12/29 17:30",
+ "indices": [
+  {
+   "name": "S&P/TSX",
+   "change": "+0.21%"
+  },
+  {
+   "name": "道瓊",
+   "change": "-0.05%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "-0.34%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "-0.61%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "大型科技與晶片股回落，美股收低；TSX 小漲收 35,533.16",
+  "headline_en": "Big tech and chip stocks pull back; S&P 500 -0.34%, TSX +0.21%",
+  "body": "S&P 500 收 7,393.40（-0.34%）、Nasdaq 24,936.33（-0.61%）、道瓊 50,456（-0.05%）；約 58% 的 S&P 500 成分股收低。TSX 收 35,533.16（+0.21%），能源股領漲。10 年期殖利率升至 5.06%（盤中一度 5.10%）。Micron -4.5%、輝達 -1.2%；Moderna +6.9%。"
+ },
+ "points": [
+  {
+   "zh": "科技與晶片股回落，S&P 500 -0.34%",
+   "en": "S&P 500 -0.34%, Nasdaq -0.61% as chip stocks fall"
+  },
+  {
+   "zh": "TSX 收 35,533.16（+0.21%），能源領漲",
+   "en": "TSX +0.21% to 35,533.16, led by energy"
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "MU",
+     "name": "Micron",
+     "note": "晶片股在出口法案生效前回落，收跌 4.5%",
+     "verdict": "",
+     "change": "-4.5%",
+     "detail": {
+      "headline": "Micron 收跌 4.5%",
+      "name_en": "Micron Technology, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 -4.5%（AP）",
+      "revenue": "",
+      "eps": "",
+      "summary": "Micron 收跌 4.5%；同類股英特爾 -1.6%、AMD -1.5%、Astera Labs -5.3%。AP 稱晶片股在美國收緊中國取得先進晶片的法律於週五生效前走弱。收盤價本期未取得。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "單一來源。",
+      "plain": "晶片股在出口管制法律生效前走弱，Micron 跌幅最大。",
+      "sources": [
+       {
+        "title": "CP24／AP 美股收盤",
+        "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "NVDA",
+     "name": "輝達",
+     "note": "收跌 1.2%，今年以來下跌約 25%",
+     "verdict": "",
+     "change": "-1.2%",
+     "detail": {
+      "headline": "輝達收跌 1.2%，距 10 月高點約跌 25%",
+      "name_en": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 -1.2%（AP；收盤價未取得）",
+      "revenue": "",
+      "eps": "",
+      "summary": "輝達收跌 1.2%，AP 稱較 10 月歷史高點下跌約 25%，並提到與執行長黃仁勳相關的爭議，內容未說明。AI 與大型科技股回落是大盤收低的主因：Alphabet -1.6%、Netflix -2.4%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "爭議細節本期未取得，未能查證。",
+      "plain": "AI 晶片股持續走弱，輝達今天小跌。",
+      "sources": [
+       {
+        "title": "CP24／AP 美股收盤",
+        "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "note": "揭露資安入侵，Gemini 4 程式碼遭複製，收跌 1.6%",
+     "verdict": "",
+     "change": "-1.6%",
+     "detail": {
+      "headline": "Alphabet 揭露資安入侵，收跌 1.6%",
+      "name_en": "Alphabet Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 -1.6%（AP）；盤中 -1.67%",
+      "revenue": "",
+      "eps": "",
+      "summary": "StockTitan 稱 Alphabet 揭露一起資安入侵，兩個 Gemini 4 模型的程式碼遭複製（單一來源，本期未能查證細節）。Alphabet 收跌 1.6%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "入侵細節為單一來源；未能查證。",
+      "plain": "Google 母公司揭露內部程式碼遭複製，股價小跌。",
+      "sources": [
+       {
+        "title": "StockTitan 盤中（11:04 ET）",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+       },
+       {
+        "title": "CP24／AP 美股收盤",
+        "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "IONQ",
+     "name": "IonQ",
+     "note": "將納入 S&P MidCap 400，盤中大漲約 11.6%",
+     "verdict": "",
+     "change": "盤中約 +11.6%",
+     "detail": {
+      "headline": "量子運算股大漲，IonQ 盤中約 +11.6%",
+      "name_en": "IonQ, Inc.",
+      "exchange": "NYSE",
+      "change_note": "11:04 ET 約 +11.63%（非收盤價）",
+      "revenue": "",
+      "eps": "",
+      "summary": "IonQ 將於 1/4 加入 S&P MidCap 400，盤中大漲；Rigetti +6.65%（印度接受其 108 量子位元系統，預期 2026 年第四季認列營收）。同時稀土股大漲：Critical Metals +22.18%（盤中最高 +29.06%）、USA Rare Earth +6.53%，起因為擔心中國因美國 AI 晶片法案限制稀土出口，中國尚未宣布任何措施。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "皆為 11:04 ET 盤中數字，收盤價未取得。",
+      "plain": "指數納入消息帶動量子運算股，擔心中國稀土限制則帶動稀土股。",
+      "sources": [
+       {
+        "title": "StockTitan 盤中（11:04 ET）",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "MRNA",
+     "name": "Moderna",
+     "note": "S&P 500 最佳表現股，收漲 6.9%",
+     "verdict": "",
+     "change": "+6.9%",
+     "detail": {
+      "headline": "Moderna 收漲 6.9%，為 S&P 500 當日漲幅第一",
+      "name_en": "Moderna, Inc.",
+      "exchange": "NASDAQ",
+      "change_note": "收盤 +6.9%（AP）",
+      "revenue": "",
+      "eps": "",
+      "summary": "Moderna 為 S&P 500 當日表現最佳，收漲 6.9%；Okta +5%。來源未說明原因。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "原因未說明。",
+      "plain": "Moderna 股價大漲，原因來源沒有說明。",
+      "sources": [
+       {
+        "title": "CP24／AP 美股收盤",
+        "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "今日未取得新消息",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "今日未取得新消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "10 年期殖利率 5.06%，週三 2:00pm ET 公布聯準會會議紀錄",
+   "detail": "10 年期殖利率收 5.06%（週一 5.04%），盤中一度達 5.10%。11 月就業報告顯示雇主裁減 6,000 個職位，9、10 月非農下修。明天公布 12 月初聯準會會議紀錄（當時升息並暗示可能再升息），週四初領失業金，週五休市；AI 晶片出口法案週五生效。"
+  },
+  {
+   "text": "油價與黃金走低，加幣走弱",
+   "detail": "Brent 約 89.37 美元（-0.9%）；2 月 WTI 約 78.93 美元（-0.96 美元，非官方結算價）；2 月黃金約 3,564 美元（-38.9 美元，約 -1.1%）。加幣約 69.40 美分（前一個比較日 69.74）。"
+  }
+ ],
+ "next_label": "明日重點",
+ "next": "週三 12/30：聯準會會議紀錄（2:00pm ET）；今天未查到明日重要財報",
+ "sources": [
+  {
+   "title": "Yahoo Finance／AP 指數收盤",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+  },
+  {
+   "title": "CP24／AP 美股收盤",
+   "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+  },
+  {
+   "title": "BNN Bloomberg／加通社 TSX 收盤",
+   "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/29/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/"
+  },
+  {
+   "title": "StockTitan 盤中（11:04 ET）",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  }
+ ]
+}
