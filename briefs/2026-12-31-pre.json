@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-31-pre",
+ "edition": "盤前快訊",
+ "date": "12/31（四）",
+ "time": "多倫多 08:23",
+ "updated": "12/31 08:45",
+ "indices": [
+  {
+   "name": "TSX 期指",
+   "change": "-0.03%"
+  },
+  {
+   "name": "道瓊期指",
+   "change": "-0.51%"
+  },
+  {
+   "name": "S&P 期指",
+   "change": "-0.49%"
+  },
+  {
+   "name": "Nasdaq 100 期指",
+   "change": "-0.60%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "年度最後交易日：美股期指下挫，油價因伊朗風險大漲約 5%",
+  "headline_en": "Final session of 2026: futures slip, oil jumps ~5% on Iran risk",
+  "body": "美股期指走低：道瓊 -0.51%、S&P 500 -0.49%（朝連續第四個下跌交易日）、Nasdaq 100 -0.60%；TSX 期指 -0.03%（較早時段讀數）。報導指油價上漲，起因是傳美國政府考慮對伊朗採取新軍事行動（尚無最終決定）：WTI 約 80.73 美元（+5.7%）、Brent 約 89.02 美元（+5.6%）。白宮宣布自 1/1 起對精煉銅進口課徵關稅，銅價大漲，Freeport-McMoRan 盤前約 +11%。聯準會會議紀錄顯示官員更擔心通膨上行風險。今天沒有查到重要財報；債市提前收盤，週五 1/1 美加休市，週一 1/4 恢復。"
+ },
+ "points": [
+  {
+   "zh": "期指走低，油價因伊朗風險飆升約 5%",
+   "en": "Futures lower; oil up ~5% on Iran risk"
+  },
+  {
+   "zh": "精煉銅關稅 1/1 起生效，銅礦股盤前大漲",
+   "en": "Copper tariff from Jan 1 lifts copper miners"
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "FCX",
+     "name": "Freeport-McMoRan",
+     "note": "銅關稅帶動，盤前約 +11%",
+     "verdict": "",
+     "change": "盤前約 +11.1%",
+     "detail": {
+      "headline": "Freeport 盤前大漲約 11%，因美國宣布精煉銅關稅",
+      "name_en": "Freeport-McMoRan Inc.",
+      "exchange": "NYSE",
+      "change_note": "盤前 55.60 美元，約 +11.1%（前收 50.03，單一來源）",
+      "revenue": "",
+      "eps": "",
+      "summary": "據 Unusual Whales，美國宣布自 2027/1/1 起對精煉銅進口課徵 15% 關稅（單一來源），Freeport 盤前報約 55.60 美元。Southern Copper 盤前約 +8.9% 至 151.98 美元（7:40 ET）。COMEX 銅期貨盤前漲幅各來源不一（約 +6.7% 至近 +9%）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前數字非收盤；關稅細節僅單一來源，銅價漲幅各來源差異大。",
+      "plain": "美國要對進口銅加稅，銅礦公司股價盤前跳漲。",
+      "sources": [
+       {
+        "title": "Unusual Whales 盤前",
+        "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-oil-final-trading-day-2026-12-31"
+       },
+       {
+        "title": "Phemex 盤前",
+        "url": "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "SCCO",
+     "name": "Southern Copper",
+     "note": "銅關稅帶動，盤前約 +8.9%",
+     "verdict": "",
+     "change": "盤前約 +8.9%",
+     "detail": {
+      "headline": "Southern Copper 盤前約 +8.9%",
+      "name_en": "Southern Copper Corporation",
+      "exchange": "NYSE",
+      "change_note": "盤前 151.98 美元，約 +8.9%（7:40 ET，單一來源）",
+      "revenue": "",
+      "eps": "",
+      "summary": "與 Freeport 同因精煉銅關稅消息盤前走高。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤前數字非收盤；單一來源。",
+      "plain": "同樣受銅關稅消息帶動。",
+      "sources": [
+       {
+        "title": "Unusual Whales 盤前",
+        "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-oil-final-trading-day-2026-12-31"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "近一日無重大消息（本期未取得盤前資料）",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "馬斯克稱 SpaceX 營運逾 120 萬顆 Nvidia Blackwell GPU（含 100 萬顆 GB300），出自 Phemex 轉述",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "今天數據：初領失業金、EIA 天然氣庫存；債市提前收盤",
+   "detail": "週初領失業金於開盤前公布（預期值未取得），EIA 天然氣庫存於上午稍後公布。今天為 2026 年最後交易日，債市提前收盤；週五 1/1 美加休市，週一 1/4 恢復。聯準會會議紀錄顯示官員看到更高的通膨上行風險。"
+  },
+  {
+   "text": "油價、黃金、銅同步走高；10 年期殖利率仍高於 5%",
+   "detail": "WTI 約 80.73 美元（+5.7%）、Brent 約 89.02 美元（+5.6%）（Phemex）；Iux24 稱 Brent 約 +6%，並提到 Houthi 攻擊沙烏地。現貨黃金約 3,556 美元（+0.85%），但今年仍將是自 2013 年以來最大年度跌幅、連續第四個月下跌（Iux24）。白銀約 41.93 美元（+3.6%）。10 年期殖利率仍高於 5%。另外中國宣布 2027/1/1 至 2028/12/31 繼續暫停對部分加拿大農產與海產課稅（含油菜籽粕、豌豆 100% 關稅）。TSX 年內約 +11.4%，接近歷史高點（Iux24）。"
+  }
+ ],
+ "next_label": "今日財報",
+ "next": "今天未查到重要財報；盤後快訊 16:53 發布（週五 1/1 休市，下一期 1/4）",
+ "sources": [
+  {
+   "title": "Unusual Whales 盤前",
+   "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-oil-final-trading-day-2026-12-31"
+  },
+  {
+   "title": "Phemex 盤前",
+   "url": "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
+  },
+  {
+   "title": "Iux24 TSX 期指",
+   "url": "https://www.iux24.com/news/tsx-futures-remain-flat-as-higher-commodity-prices-offset-year-end-trading-pressures-20261231/"
+  }
+ ]
+}
