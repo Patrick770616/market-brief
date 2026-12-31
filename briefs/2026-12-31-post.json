@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-31-post",
+ "edition": "盤後快訊",
+ "date": "12/31（四）",
+ "time": "多倫多 16:53",
+ "updated": "12/31 17:10",
+ "indices": [
+  {
+   "name": "TSX",
+   "change": "-0.41%"
+  },
+  {
+   "name": "道瓊",
+   "change": "-0.88%"
+  },
+  {
+   "name": "S&P 500",
+   "change": "-0.90%"
+  },
+  {
+   "name": "Nasdaq",
+   "change": "-0.96%"
+  }
+ ],
+ "lead": {
+  "tag": "頭條",
+  "headline": "2026 年最後一日：美股連四跌收低，10 年期殖利率升至 5.21%",
+  "headline_en": "Stocks end 2026 on four-day slide as 10-year yield jumps to 5.21%",
+  "body": "S&P 500 收 7,265.61（-0.90%），全年 +6.1%；道瓊收 49,520.78（-0.88%），全年 +3.0%；Nasdaq 收 24,493.17（-0.96%），全年 +5.4%（年度數字出自單一來源）。Russell 2000 跌 0.90%，VIX 升至 17.69。油價因傳美國考慮對伊朗新軍事行動大漲（WTI 約 80.63 美元、約 +4%），推升通膨疑慮，10 年期殖利率由 5.06% 升至 5.21%。精煉銅關稅（1/1 起 15%）帶動銅期貨約 +10%。TSX 收 35,173.12（-145.75 點、-0.41%），報導指年初至今約 +10.9%（單一來源）；午後材料股與能源股漲幅消退，金融等利率敏感股承壓。"
+ },
+ "points": [
+  {
+   "zh": "美股連四跌作收，10 年期殖利率升至 5.21%",
+   "en": "US stocks end 2026 on four-day slide; 10-yr yield at 5.21%"
+  },
+  {
+   "zh": "TSX 收 35,173.12（-0.41%），全年約 +10.9%",
+   "en": "TSX -0.41% to 35,173.12; ~+10.9% for 2026"
+  }
+ ],
+ "sections": [
+  {
+   "title": "美國",
+   "items": [
+    {
+     "ticker": "FCX",
+     "name": "Freeport-McMoRan",
+     "note": "銅關稅帶動，盤中約 +12.4%",
+     "verdict": "",
+     "change": "盤中約 +12.4%",
+     "detail": {
+      "headline": "Freeport 盤中大漲約 12%，因美國銅關稅",
+      "name_en": "Freeport-McMoRan Inc.",
+      "exchange": "NYSE",
+      "change_note": "1:05pm ET 盤中約 +12.42%（非收盤，單一來源）",
+      "revenue": "",
+      "eps": "",
+      "summary": "StockTitan 報導，Freeport 在約 1:05pm ET 漲約 12.4%，與川普宣布自 2027/1/1 起對精煉銅進口課徵 15% 關稅有關（不含礦砂與精礦）；COMEX 銅當時約 6.03 美元／磅、+10.1%。The Company Chronicle 稱該關稅於 2028/1/1 將加倍至 30%（轉述 NY Post 引 Bloomberg）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字，收盤價未取得；關稅細節為媒體轉述。",
+      "plain": "美國要對進口銅加稅，銅價與銅礦股大漲。",
+      "sources": [
+       {
+        "title": "StockTitan 盤中（1:05pm ET）",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "SCCO",
+     "name": "Southern Copper",
+     "note": "銅價大漲，盤中約 +5.1%",
+     "verdict": "",
+     "change": "盤中約 +5.1%",
+     "detail": {
+      "headline": "Southern Copper 盤中約 +5.1%，漲幅低於盤前",
+      "name_en": "Southern Copper Corporation",
+      "exchange": "NYSE",
+      "change_note": "1:05pm ET 盤中約 +5.05%（非收盤，單一來源）",
+      "revenue": "",
+      "eps": "",
+      "summary": "同受銅價走高帶動，主要營運在秘魯與墨西哥；盤中漲幅低於稍早盤前報的約 +8.9%。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字，收盤價未取得。",
+      "plain": "銅價大漲，但漲幅比盤前小。",
+      "sources": [
+       {
+        "title": "StockTitan 盤中（1:05pm ET）",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       }
+      ]
+     }
+    },
+    {
+     "ticker": "JBLU",
+     "name": "JetBlue",
+     "note": "油價大漲，航空股重挫，盤中約 -11.2%",
+     "verdict": "",
+     "change": "盤中約 -11.2%",
+     "detail": {
+      "headline": "JetBlue 盤中重挫約 11%，因油價飆升",
+      "name_en": "JetBlue Airways Corporation",
+      "exchange": "NASDAQ",
+      "change_note": "1:05pm ET 盤中約 -11.19%（非收盤，單一來源）",
+      "revenue": "",
+      "eps": "",
+      "summary": "StockTitan 指油價上漲引發航空股賣壓：JetBlue 約 -11.2%、Frontier 約 -10.4%；郵輪股 Carnival 約 -5.1%（皆為 1:05pm ET 盤中數字）。",
+      "guidance": "",
+      "dividend": "",
+      "management": "",
+      "risks": "盤中數字，收盤價未取得。",
+      "plain": "油價大漲讓航空公司成本增加，股價重挫。",
+      "sources": [
+       {
+        "title": "StockTitan 盤中（1:05pm ET）",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "觀察清單",
+   "items": [
+    {
+     "ticker": "RY",
+     "name": "皇家銀行",
+     "note": "近一日無重大消息（本期未取得收盤資料）；TSX 金融股午後承壓",
+     "verdict": "",
+     "change": ""
+    },
+    {
+     "ticker": "SPCX",
+     "name": "SpaceX",
+     "note": "近一日未取得新消息",
+     "verdict": "",
+     "change": ""
+    }
+   ]
+  }
+ ],
+ "macro": [
+  {
+   "text": "殖利率跳升：10 年期 5.21%、2 年期 4.98%",
+   "detail": "10 年期 5.21%（前日 5.06%）、2 年期 4.98%（前日 4.83%）、30 年期 5.59%（前日 5.47%）。報導指殖利率隨油價上升，因油價推高通膨風險、降低降息機率。Freddie Mac 30 年房貸利率該週 7.25%。上週初領失業金 18.8 萬人（預期 19 萬，前值修正為 18.2 萬；StockTitan 轉述）。"
+  },
+  {
+   "text": "油價、銅大漲；黃金約 3,585 美元",
+   "detail": "WTI 2 月約 80.63 美元（4pm ET，約 +4%）；Brent 3 月約 89.45 美元（1pm 盤中，+6.1%，前結算 84.32），主因傳美國考慮對伊朗新軍事行動。COMEX 銅 3 月約 6.02 美元／磅（+約 10%）。黃金 2 月期貨約 3,585 美元（各來源約 3,581～3,585，未給單日漲跌）。加幣 69.32 美分。1/1 美加休市。"
+  }
+ ],
+ "next_label": "下一期",
+ "next": "週五 1/1 休市；下一期盤前快訊 1/4（一）08:23，盤後 16:53 已排程",
+ "sources": [
+  {
+   "title": "The Company Chronicle 收盤",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-9-percent-10-year-yield-5-21-oil-copper-december-31-2026"
+  },
+  {
+   "title": "StockTitan 盤中",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "title": "Ad-hoc-news TSX 收盤",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-composite-closes-0-41-prozent-lower-on-new-year-s-eve/70715237"
+  },
+  {
+   "title": "Business Upturn TSX",
+   "url": "https://businessupturn.com/usa/money/canada-markets/tsx-composite-inches-lower-to-close-out-2026/"
+  },
+  {
+   "title": "BNN Bloomberg 盤中",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/31/sptsx-composite-index-down-140-points-us-markets-also-down/"
+  }
+ ]
+}
